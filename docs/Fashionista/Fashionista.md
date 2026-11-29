@@ -6,10 +6,9 @@ has_children: true
 has_toc: false
 ---
 
-[Next: Installation](/Fashionista/Installation.html){: .btn .btn-purple }
-{: .text-center }
-
 # {{ page.title }}
+
+[Next: Installation](/Fashionista/Installation.html){: .btn .btn-purple }
 {: .text-center }
 
 {: .important}
@@ -18,13 +17,14 @@ has_toc: false
 
 ## Quick Links
 
+- [Installation](Installation.html)
+- [Fashion](Fashion.html)
 - [Profiles](Profiles.html)
 - [Optional Mods](OptionalMods.html)
+- [Controls](Controls.html)
 - [Gameplay Tips](GameplayTips.html)
-- [Fashion - Outfits and Armors](Fashion.html)
-- [Files](Files.html)
-- [System Requirements](Installation/Requirements.html)
-- [Changelog](Changelog.html)
+- [Common Issues](CommonIssues.html)
+- [Changelog](Reference/Changelog.html)
 
 ## What is Fashionista?
 

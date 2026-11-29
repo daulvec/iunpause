@@ -3,119 +3,222 @@ layout: default
 title: Optional Mods
 parent: Fashionista
 nav_order: 4
-has_children: false
 ---
 
 # {{ page.title }}
 
 {: .caution}
-> The Game is a bit finicky when it comes to stacking overhauls and if you enable other profiles, the game will break or not even launch.
+> The game is finicky when it comes to stacking overhauls. If you enable mods from other profiles, the game will break or not launch at all.
 >
-> The Only extra mods you can enable on a profile are the ones in the Fashion, Optional Mods, and in some Cases in the Overhauls > {Profile Name} > {Profile Name} - Option Mods folders.
+> The only extra mods you should enable on a profile are the ones in **Optional Mods**. Overhaul options are picked in game, see [Overhaul options](#overhaul-options).
 
-This should walk you through the various options for the optional mods, I have tried to include almost all the outfits, overhauls and optional mods that are avaible and work for the game. 
-
-{: .caution}
-> I have tried to make all the optional mods work for all profiles but the overhaul specific ones will NOT work on other profiles and due to the way that some Profiles are built (such as some profiles having non-standard clans), some of the optional mods will not work on every profile.
+I want the list to need as few choices as possible, so most options are now changed in game instead of by switching mods on and off in MO2. This page covers what is still optional and where each setting lives.
 
 ## Fashion
 
-This is where you will find all the alternative outfits for the list.
+You no longer need to enable outfit mods to try them. Press **F7** in game to open the Wardrobe, where every outfit in the list can be worn. See [Fashion](Fashion.html#see-outfits-in-game-with-the-wardrobe) for how it works.
 
-They are broken up by clan and gender (this game was released in 2004).
+## Overhaul options
 
-This game has the option for your character to have 5 different outfits (one starting outfit and four additional ones) and you unlock them by buying them or playing the game. There is no way to have more then the 4 additional outfits.
+Overhauls that come with optional parts (the choices you would normally make in their installer) are now set in game with **Overhaul Options**, so you no longer enable them in MO2.
 
-The mods in each area have a note that has information on what they cover; armor 0-4, HUD and hands.
+1. Launch the profile for the overhaul you want to play.
+2. At the main menu, go to **Options** and click **Overhaul Options...** at the bottom.
+3. Tick the checkboxes or pick from the drop-downs. Only the options for the overhaul this profile loads are shown.
+4. Click **Done**. Options marked * need a game restart, and the dialog tells you when one is needed. Texture options change straight away. **Cancel** goes back without saving, and **Defaults** goes back to the list's defaults.
 
-- **Armor**: 0 is your starting outfit.
-- **Armor**: 1-4 are the other 4 outfits in the game.
-- **HUD**: means that the UI will be updated so that the outfit looks the same as the item your character is wearing.
-- **Hands**: means that there is custom Hands for the first person view of the character.
+{: .text-center }
+![The Overhaul Options button on the Options screen](/media/img/InGame/Options-OverhaulOptions-button.jpg)
 
-I have enabled my preferred defaults for the Fashionista profile, but feel free to take a look at the [Fashion page](Fashion.html) to take a look at most of the outfits that are in the list. I have not updated a fair number of them due to time but I will get to them all eventually.
+{: .text-center }
+![Overhaul Options for The Final Nights Reborn](/media/img/InGame/OverhaulOptions-dialog.jpg)
 
-You can only have **1 (one)** outfit for each slot, some of the mods only cover some of the slots, so you can mix and match a bit. If you enable more the one mod that covers a slot, the lower on the list or higher in priority will overwrite the other mods, so enabling all the outfits will just make the last outfits load.
+Some options follow your character instead, such as the Bloodlines Extreme Nosferatu and Hunter packs. They are used automatically for that clan or for hunters, and show greyed out because there is nothing to pick.
 
-## Overhauls
+In MO2, each overhaul's options are in one **{Overhaul} - Overhaul Options** mod inside its own separator. Leave it enabled, along with the **Overhaul Options** mod. An overhaul separator is **pink** if that overhaul has options and **red** if it has none.
 
-Some of the overhauls come with multiple options (selectable during installation), I have broken these out into their own mods so you can enable them if you wish.
+| Overhaul | Options (default) |
+| -------- | ----------------- |
+| [Bloodlines Extreme](/Fashionista/Profiles.html#bloodlines-extreme) | Taxi colour (BE yellow), Black Anaconda (off), Nosferatu pack (automatic), Hunter pack (automatic) |
+| [Bloodlines Prelude I](/Fashionista/Profiles.html#bloodlines-prelude-i) and [II](/Fashionista/Profiles.html#bloodlines-prelude-ii) | Female hunter look (light-skinned HunterC), Improved male hunter (on) |
+| [Companion Mod Core Edition](/Fashionista/Profiles.html#companion-mod-core-edition) | Requested companions (off), Updated character skins (on) |
+| [Barabbah's Addon](/Fashionista/Profiles.html#barabbahs-addon) | Arsenal mod (on), Alternate clans (off) |
+| [VTMB HD Overhaul](/Fashionista/Profiles.html#hd-overhaul) | Optional art and immersion (on), Brighter UI (on) |
+| [Clan Quest Mod](/Fashionista/Profiles.html#clan-quest-mod) | Weapon sounds (on), Companion Mod features (on), Camarilla Edition lite (on) |
+| [The Final Nights Reborn](/Fashionista/Profiles.html#the-final-nights-reborn) | Cheaper powerups and books (on), Stackable melee weapons (off) |
+| [Antitribu](/Fashionista/Profiles.html#bloodlines-antitribu) | No Nazi symbols (on), Lasombra all black clothes (off) |
 
-{: .caution}
-> These Mods ONLY work per-profile and if you enable one that is, for example, inteneded for Bloodlines Extreme it will **NOT** work for the Fashionista profile.
+The other overhauls have no options. Each profile page has the details.
 
-You find these mods in Overhauls > Overhauls Name > Overhauls Name - Optional Mods
+{: .tip}
+> The `overhaul_options` console command lists every option and whether it is in use.
 
-I have enabled the recommended ones for each overhaul or what my preference is, but feel free to enable what you want.
+## Optional Mods separator
 
-## Optional Mods Seperator
+### CaineLight Family of Mods
 
-This will cover all the sub-folders in this area.
+These mods are by the same author and share one settings screen. Their settings files (`cainelight.ini`, `cainehud.ini`, `cainesub.ini`, `cainecam.ini` and so on) are in MO2 under **Overwrite > Root > Bin > loader**. Every setting is explained inside the file, and most are re-read while the game runs.
 
-### Audio Options
+{: .tip}
+> **In-game settings:** at the main menu, press **C**. Click the settings with the mouse, or use the arrow keys, Enter, Page Up and Page Down, and press Esc to close. It has pages for CaineHud and CaineSub. With CainePad you can also open it with **LS + RS** on a controller.
 
-#### Optional music HUSHED
+#### CaineLight - Modern graphics effects and shaders (enabled)
 
-Makes some of the optional music in the Unofficial Patch lower volume so its not so deafening. 
-Disable to get the original volume back if it's too low for you.
+This is the graphics mod for the list and replaces the ReShade and ENB options I used to include. It adds per-pixel lighting on characters and props, world reflections, softer shadows, ambient occlusion, anti-aliasing, bloom and anisotropic filtering, without changing any game files. Settings are in `cainelight.ini`.
 
-#### Blade - New Order Confusion Music for Asylum
+If you see faint marks on the edges of letters, set `MSAA=0` in the `[Display]` section of `cainelight.ini`.
 
-Optional music for the asylum, I like this but disable it to get the original music back.
+#### CaineCam - Modern third person camera (enabled)
+
+A modern third-person camera: it orbits the character, you move where the camera faces, and it adds lock-on and aiming. **Mouse 4** swaps the camera between shoulders. It also has a first-person body view, which is off by default because it can be buggy. Settings are in `cainecam.ini`. Disable the mod to get the game's own camera back.
+
+#### Gunplay - Firearms Combat Gameplay Rebalance (enabled)
+
+Makes guns usable: a tighter reticle, faster recovery after each shot, and much smaller recoil. Your Firearms skill still matters, but a new character is no longer helpless. Fire rate, magazines, prices and sounds are not changed.
+
+How hard gun fights are is set in `gunplay.ini`, in the **Gunplay** mod folder under `Root\Bin\loader\blse\mods\gunplay\`. The numbers are multipliers (1 = the mod's default, 0.5 = half, 1.5 = half as much again) for recoil, reticle size, recovery, damage, aiming and enemy accuracy. Disable the mod if you want the original gunplay.
+
+#### Dead Weight - Jolt Physics ragdolls (enabled)
+
+Replaces the game's stiff 2004 ragdolls and snapped flinches with real-time physics. Bodies fall, fly and slump onto stairs and cover more naturally, living NPCs rock back when they are shot or hit, and burning vampires collapse with their skeleton. Bodies also stay around: they no longer vanish behind your back after 10 seconds, and in interiors they stay for as long as you are inside.
+
+- Hold **E** (Use) on a dead body to pick it up and drag it, let go to drop it. You can also push bodies by walking into them, or shoot and slash them.
+- Sprinting into friendly NPCs (with Celerity) pushes past them.
+
+The mod is in early development, so expect the odd visual glitch. Settings are in `jolt_ragdolls.ini`, in the **Dead Weight** mod folder under `Root\Bin\loader\blse\mods\jolt_ragdolls\`. Console commands: `jolt_status` shows what it is doing and `jolt_reload` reloads the ini without restarting.
+
+#### Interactive Lockpicking (disabled)
+
+Skyrim-style lockpicking. Instead of waiting while your character kneels at a door, a 3D lock fills the screen: move the pick with the mouse, turn the lock with **Move Left / Move Right**, and leave with **Esc**, the right mouse button or **Use**. Your Lockpicking skill decides how wide the sweet spot is, each dot of Security makes one more lock level easier, and forcing a lock can jam it for a while.
+
+It is a big change to how the game plays, so it is off by default. Enable it if you want it. Settings are in `interactive_lockpicking.ini` in its mod folder; type `locks_reload` in the console after changing them. Locked containers and padlocks still use the game's own lockpicking.
+
+#### CainePad - Native Controller Support (disabled)
+
+Controller support for gameplay, menus, dialogue, the character sheet and computers. Enable it if you play with a controller. Click both sticks (**LS + RS**) to open its settings and change the buttons. A note in the lower right of the main menu names the controller it found.
 
 ### Accessibility Mods
 
-#### Set Malkavians Font to Standard Font
+#### Passive Disciplines visual FX begone (1st person) (disabled)
 
-The Malkavians use some pretty wild and crazy looking fonts that can be hard (or even impossible) for some people to read.
+Tones down the first-person screen effects of passive disciplines (Auspex, Blood Buff, Celerity, Fortitude, Presence and Protean). Enable it if those effects bother you or make the screen hard to read.
 
-I really like the effect but I've included this mod as an option for people who want to remove it.
+## Malkavian font
 
-Enable the following mod to set the font to the default one that all the other clans use:
+Malkavians get their own, very hard to read dialogue font. I like the effect, so the list keeps it by default. If you want normal fonts instead, change it in CaineSub.
 
-![Malkavian Font Location](/media/img/Optional%20Mods/Accessibility%20Mods.png)
+**In game**
+
+1. At the main menu press **C** and go to the CaineSub page.
+2. Turn **Game Fonts** off. All dialogue, Malkavian answers included, then uses CaineSub's modern font.
+3. Turn **Game Fonts** back on to get the game's own fonts, and the Malkavian font, again.
+
+**Only the Malkavian font** (keeps the game's fonts for everything else)
+
+Open `cainesub.ini` in **Overwrite > Root > Bin > loader** and, in the `[Dialogue]` section, set `MalkavianFont=` to a normal font:
+
+```ini
+MalkavianFont=Source Serif 4
+```
+
+The built-in fonts are **Source Serif 4**, **Noto Serif** (serif, gothic feel), **Source Sans 3** and **Noto Sans**, and you can also use any font installed in Windows. Set it back to `MalkavianFont=` (empty) to follow Game Fonts again. There are matching settings for the skill answers (`PersuasionFont`, `SeductionFont`, `IntimidateFont`, `DominateFont`, `DementationFont`).
+
+## UI and HUD
+
+### Clan UI Themes (automatic)
+
+The list includes the clan-specific interfaces for **Nosferatu**, **Toreador** and **Ventrue**. You do not need to switch them yourself: **Clan UI Themes** uses the theme that matches the clan you play. Clans without a theme use the normal interface.
+
+- The clan is picked up when you finish creating your character and whenever you load a save.
+- When the clan changes, the theme switches in game (the game reloads its materials, which can take a moment). If it does not, it will be right the next time you start the game.
+- Leave all the clan interface mods enabled. They do not overwrite the game's files, so they cannot conflict with each other.
+
+### CaineHud styles
+
+CaineHud can redraw the in-game HUD in several styles. Fashionista uses `Style=game`, which keeps the game's own HUD so the clan themes above show, and CaineHud only adds its interact prompt and stealth markers.
+
+To change it, press **C** at the main menu and open the HUD page, or edit `Style=` in `cainehud.ini` (**Overwrite > Root > Bin > loader**):
+
+{: .text-center }
+![The HUD page of the Caine settings screen](/media/img/InGame/CaineSettings-HUD.jpg)
+
+| Style | Looks like |
+| ----- | ---------- |
+| `game` | The game's own HUD, with the clan themes (Fashionista default) |
+| `remastered` | Bloodlines' own HUD redrawn sharp |
+| `diamonds` | After Bloodlines 2 |
+| `shards` | After Dishonored |
+| `arcs` | After Dishonored 2 |
+| `angular` | After Deus Ex: Human Revolution |
+| `medallions` | After BioShock Infinite |
+| `gears` | After BioShock |
+| `classic` | Bronze and glass, art nouveau |
+| `minimal` | Labels, thin bars and numbers |
+
+Any style other than `game` draws over the game's HUD, so the clan theme no longer shows on the HUD (menus keep it). The `[Parts]` section lets you mix them, for example a CaineHud style for health and blood but the game's own for money. Set `Style=game` again to go back.
+
+### CaineSub - Modern dialog UI and subtitles (enabled)
+
+CaineSub redraws the conversation screen and turns background speech into proper subtitles.
+
+- **Dialogue:** the answers are shown as bars in the middle of the screen with their number key and the game's skill colours, and the person's line and name under them. With the mouse cursor showing you can click an answer.
+- **Subtitles:** NPC barks, overheard talk, radio and TV show as subtitles at the bottom of the screen with the speaker's name, instead of the small lines in the top left.
+
+Press **C** at the main menu to change it: the dialogue layout (a stack in the middle, a side column, a bottom panel, a controller-style cross, or **framed**, which uses the game's own dialogue frame), sizes, positions and fonts. Colours are only in `cainesub.ini`: `Colors=classic` (the game's own gold) or `white`, separately for dialogue and subtitles.
+
+Subtitles need the game's own captions on (**Options > Audio > Captions**). In the ini, `Enabled=0` in `[Subtitles]` or `[Dialogue]` turns that part off, `Enabled=hide` hides spoken lines completely, and `Enabled=cinematic` hides street barks, radio and TV but keeps subtitles in cutscenes.
+
+### VTMB Minimap (enabled)
+
+A minimap radar with live NPC blips. **F8** turns it on and off. The style (Modern or Noir), size and position are in `minimap.ini` in the **VTMB Minimap** mod folder under `Root\Bin\Loader\`.
+
+### VTMB Phone (enabled)
+
+A phone for your character. Press **Up Arrow** to open it, use the arrow keys and Enter to move around, and **Backspace** to go back and close it.
+
+- **Music:** plays your own `.mp3`, `.wav` or `.wma` files. Put them in `bin\loader\music` (in MO2, a new mod with them under `Root\Bin\loader\music\`).
+- **Camera:** takes normal game screenshots, with a selfie mode.
+- **Mail:** read your haven mail anywhere.
+- **Maps (beta):** fast travel to other areas. Only travel to places your current hub connects to, and be careful: some maps take your weapons, and travelling to them can lose items or progress.
+
+### VTMB Cheat Menu (enabled)
+
+A trainer for unlocking havens and disciplines, giving items and playing animations. Open the console first, then press **F11** (without the console the cursor won't work). It is experimental, so save before using it.
+
+### Wardrobe Menu Mod (enabled)
+
+Press **F7** to change your outfit. See [Fashion](Fashion.html#see-outfits-in-game-with-the-wardrobe).
+
+## Posters
+
+The poster mods have been replaced by **Poster Picker**. Go to **Options > Posters...** in the game to choose each of the four haven posters (Damsel, Jeanette, Ming Xiao and VV) with a large preview. Every poster can come from a different set or stay the game's own. **Done** saves, **Cancel** keeps the old choice, and **Defaults** goes back to the list's default (Posters Modification). The posters change straight away in a running game.
+
+{: .text-center }
+![Poster Picker in the Options screen](/media/img/InGame/PosterPicker.jpg)
+
+All the poster sets that used to be separate mods are included in the picker, so do not enable the old poster mods as well.
+
+### Make your own poster set
+
+Poster Picker's download includes **Poster Set Maker.html**, a small offline tool that turns your own pictures into a set:
+
+1. Open `Poster Set Maker.html` in any current browser. It works offline and your pictures never leave your PC.
+2. Type a name for the set. This is the name shown in game.
+3. Choose a picture (PNG, JPG, WebP and so on) for each poster you want to change. Posters are twice as tall as they are wide, so choose **Fill the poster** to crop or **Show the whole picture** to add black bars.
+4. Click **Make the set (.zip)**.
+5. In MO2, install the zip as a new mod as it is, enable it, and restart the game. Your set then shows up in **Options > Posters...**.
+
+## Audio
+
+- **Asylum Playlist** (enabled): the Asylum club plays a playlist instead of one looping song. **Asylum Playlist extra music** adds the extra tracks.
+- **Malkavian Whispers Reloaded** (enabled): adds Malkavian whispers across the game when you play a Malkavian, and handles uninterrupted background music for everyone else. It switches by itself, so the older **Malkavian Whispers UPgraded** and **Uninterrupted background music** mods are no longer needed. Leave them disabled.
+
+## NPC options
+
+**Fashion > NPC Options** has alternative looks for some NPCs (Heather, VV, Damsel, Jeanette and Therese, Beckett, Strauss, Isaac, Imalia, Pisha and others). They are disabled unless I prefer them over the default NPC overhauls. Only enable one mod for each character.
 
 ## ReShade and ENB
 
-ReShade options are in **Optional Mods > Reshades**. Disable one preset before enabling another.
+ReShade and ENB presets are no longer included. CaineLight already does lighting, anti-aliasing, bloom and colour, and stacking a ReShade on top doubles those effects. ReShade and ENB also install their own `d3d9.dll`, which replaces the DXVK file used by the HD Overhaul and Bloodlines Extreme profiles.
 
-| Feature         | Keybind    | Description                          |
-| --------------- | ---------- | ------------------------------------ |
-| ReShade Effects | Ctrl + F12 | Toggle all ReShade effects on/off    |
-| ReShade Overlay | Ctrl + F11 | Toggle ReShade configuration overlay |
-
-ENBs are no longer included with Fashionista because I do not want to redistribute those files. If you want to use one, download it from its original mod page and add it to your own installation.
-
-### Add Dev0lved ENB yourself
-
-1. Download the Dev0lved ENB archive from its [Nexus Mods files page](https://www.nexusmods.com/vampirebloodlines/mods/10?tab=files).
-2. In MO2, install the archive as a new mod. If MO2 shows an installation tutorial, select **Exit Tutorial**.
-3. In MO2's installation dialog, right-click the top-level `unofficial_patch` folder and create a directory named `Root` inside it.
-4. Select every other file and folder in `unofficial_patch` and move them into `Root`. The `Root` folder should now contain the ENB files, including `d3d9.dll` and `enbseries.ini`.
-5. Continue past MO2's folder-structure warning and complete the installation.
-6. Move the new mod under **Optional Mods > Reshades** in MO2's left panel and enable it.
-7. Launch the game through MO2. An ENB notification in the game window confirms that it loaded.
-
-Keep any other ENB disabled while testing this one. Because this is a user-added mod, include it in the [changes you report when asking for support](/Fashionista/Misc/CommonIssues.html#getting-support).
-
-### Malkavian Whispers
-
-#### Malkavian Whispers UPgraded
-
-This mod adds a chance to play Malkavian whispers on all maps in the game. This changes the same files as the Uninterrupted background music mod and should only be selected if you're playing a Malkavian, so it's disabled by default.
-
-{: .thanks}
->The Upgraded version was made by [Svarttjern](https://www.nexusmods.com/vampirebloodlines/mods/369) and I would like to thank them for it.
-
-#### Uninterrupted background music
-
-This mod attempts to fix the background music not looping when you open menus.
-
-{: .caution}
-> You can only have one of these enabled at a time, they both edit the same thing.
-
-## UI Themes
-
-This is a group of UI overhauls based on specific clans. They're a nice touch if you're playing one of the clans, so I do suggest them. But keep in mind that some of the overhauls have custom themes, so enabling them can cause things to look odd for any profile that is not Fashionista or Unofficial Patch.
-
-![UI Themes Location](/media/img/Optional%20Mods/UI.png)
+If you still want to add one yourself, install it as a new mod with its files in a `Root` folder (for example `Root\d3d9.dll`), place it under **Optional Mods**, and disable CaineLight while you use it. Only use one at a time, and do not use one on the HD Overhaul or Bloodlines Extreme profiles. Because it is a mod you added, include it in the [changes you report when asking for support](/Fashionista/CommonIssues.html#getting-support).

@@ -7,7 +7,6 @@ has_toc: false
 ---
 
 # {{ page.title }}
-{: .text-center }
 
 <!-- ## Quick Links
 

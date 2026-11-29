@@ -2,10 +2,12 @@
 layout: default
 title: Gameplay Tips
 parent: Fashionista
-nav_order: 5
-has_children: false
-has_toc: false
+nav_order: 6
+redirect_from:
+  - /Fashionista/Misc/Gameplay Guide.html
 ---
+
+# {{ page.title }}
 
 This section contains helpful gameplay tips and strategies for playing with the Fashionista modlist.
 
@@ -54,3 +56,7 @@ If this is your first time playing the game, most people will suggest you don't 
 
 - The Ocean House Hotel is one of the best levels in any game, period. Don't skip it.
 - Don't skip the hospital.
+
+**Guns:**
+
+- With the Gunplay mod on the main profile, guns are a real option from the start, even with low Firearms. Ammo is not cheaper, so they can still be expensive to keep fed early on.

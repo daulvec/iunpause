@@ -1,16 +1,15 @@
 ---
 layout: default
-title: Step 3 - Installation
+title: Step 2 - Install the list
 parent: Installation
 grand_parent: Fashionista
-nav_order: 3
+nav_order: 2
 ---
 
-[Previous: Pre-Installation](/Fashionista/Installation/PreInstallation.html){: .btn .btn-purple }
-[Next: Post-Installation](/Fashionista/Installation/PostInstallation.html){: .btn .btn-purple }
-{: .text-center }
-
 # {{ page.title }}
+
+[Previous: Before you install](/Fashionista/Installation/BeforeYouInstall.html){: .btn .btn-purple }
+[Next: Post-installation](/Fashionista/Installation/PostInstallation.html){: .btn .btn-purple }
 {: .text-center }
 
 {: .important}
@@ -18,8 +17,6 @@ nav_order: 3
 
 {: .caution}
 >You don't need to run the game prior to installing the modlist.
-
-## Installation
 
 Open Wabbajack and and click Get Started
 
@@ -71,6 +68,6 @@ Set the installation location to a folder on the root of a drive, something like
 >
 >The download location does not have to be on the same drive as the installation location and the download location can be on a HDD if needed.
 
-[Previous: Pre-Installation](/Fashionista/Installation/PreInstallation.html){: .btn .btn-purple }
-[Next: Post-Installation](/Fashionista/Installation/PostInstallation.html){: .btn .btn-purple }
+[Previous: Before you install](/Fashionista/Installation/BeforeYouInstall.html){: .btn .btn-purple }
+[Next: Post-installation](/Fashionista/Installation/PostInstallation.html){: .btn .btn-purple }
 {: .text-center }

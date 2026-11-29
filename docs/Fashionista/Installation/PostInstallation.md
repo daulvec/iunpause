@@ -1,21 +1,20 @@
 ---
 layout: default
-title: Step 4 - Post-Installation
+title: Step 3 - Post-installation
 parent: Installation
 grand_parent: Fashionista
-nav_order: 4
+nav_order: 3
 ---
 
-[Previous: Installation](/Fashionista/Installation/InstallingTheList.html){: .btn .btn-purple }
-[Next: Launch the Game](/Fashionista/Installation/Launch.html){: .btn .btn-purple }
-{: .text-center }
-
 # {{ page.title }}
+
+[Previous: Install the list](/Fashionista/Installation/InstallingTheList.html){: .btn .btn-purple }
+[Next: Play and update](/Fashionista/Installation/PlayAndUpdate.html){: .btn .btn-purple }
 {: .text-center }
 
 After Wabbajack has given you the "installation successful" screen, you're free to close it.
 
-## Open Mod Organzier 2
+## Open Mod Organizer 2
 
 The list is built using Mod Organizer 2 and we use this to run the list and pick your options and profiles.
 
@@ -45,8 +44,8 @@ For most new people I would suggest running the list as is.
 > **DO NOT UNDER ANY CIRCUMSTANCES RUN LOOT.**
 >
 > The load order is exactly as intended out of the box and you do not need to change it.  
-> Plus it only works for Skyrim so double don't use it.  
+> Plus it only works for Skyrim so double don't use it.
 
-[Previous: Installation](/Fashionista/Installation/InstallingTheList.html){: .btn .btn-purple }
-[Next: Launch the Game](/Fashionista/Installation/Launch.html){: .btn .btn-purple }
+[Previous: Install the list](/Fashionista/Installation/InstallingTheList.html){: .btn .btn-purple }
+[Next: Play and update](/Fashionista/Installation/PlayAndUpdate.html){: .btn .btn-purple }
 {: .text-center }

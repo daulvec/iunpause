@@ -16,9 +16,7 @@ A website for support of all my Wabbajack Mod Lists.
 [Install](/Fashionista/Installation.html) · [Profiles](/Fashionista/Profiles.html) · [Fashion](/Fashionista/Fashion.html)
 {: .text-center }
 
-Fashionista is a Vampire the Masquerade: Bloodlines list that I put together so when I reinstall the game every 6 months I don't have to redo my mod setup. It's here in case other people are like me. Its focus is a bit all over the place but it contains new content, better graphics, changes to the looks of the characters, changes to the UI, and a ton of bug fixes.
-
-Fashionista has separate Steam and GOG Wabbajack lists with the same mods and profiles. Choose the list that matches your copy of Bloodlines. [See the installation requirements](/Fashionista/Installation/Requirements.html) before you begin.
+A Vampire: The Masquerade - Bloodlines list with new content, better graphics, new looks for the characters, a modern UI and a ton of bug fixes. Available for Steam and GOG. [Read more about Fashionista](/Fashionista/Fashionista.html).
 
 ## Fashionista RTX Edition
 
@@ -40,10 +38,8 @@ This list is still being developed and you can find the beta for it here
 
 There is currently no support and is provided as is.
 
-## Modding Bloodlines
+## Guides
 
-[Explore Modding Bloodlines](/ModdingBloodlines/ModdingBloodlines.html){: .btn .btn-purple }
+[Explore the guides](/Guides/Guides.html){: .btn .btn-purple }
 
-[Extracting Mod Installers](/ModdingBloodlines/ExtractingInstallers.html) · [Animated Textures](/ModdingBloodlines/AnimatedTextures.html) · [Editing the Main Menu](/ModdingBloodlines/EditingMainMenu.html) · [Console Commands](/ModdingBloodlines/Console%20Commands.html) · [Create Your Own List](/Fashionista/CreateYourOwnList.html)
-
-A comprehensive guide and resource collection for modding Vampire: The Masquerade - Bloodlines. Whether you're new to modding or looking to create your own content, this section provides tutorials, tools, and community resources.
+Modding guides for the games I make lists for. The [Bloodlines guide](/Guides/Bloodlines/Bloodlines.html) covers tools, tutorials, the Script Extender and [building your own Wabbajack list](/Guides/Bloodlines/CreateYourOwnList.html). Guides for Bloodlines 2, Alice and Stardew Valley are coming later.
