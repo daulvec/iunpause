@@ -15,6 +15,78 @@ redirect_from:
 
 Fashionista is available as separate Steam and GOG Wabbajack lists. Both contain the same mods and profiles. Install the list that matches your copy of Bloodlines; see the [requirements](/Fashionista/Installation/BeforeYouInstall.html#requirements) and [installation guide](/Fashionista/Installation.html).
 
+## Fashionista 3.0 Steam and GOG
+
+### Added
+
+- [Auspex Audio](https://www.nexusmods.com/vampirebloodlines/mods/452)
+  - `Auspex Audio 452 1.0.1 2026-11-28T13-10Z bBDyMOt9.zip`
+- [Wardrobe Menu Mod](https://www.nexusmods.com/vampirebloodlines/mods/453)
+  - `Wardrobe 453 1.0 2026-11-26T22-48Z sPCTRq0n.zip`
+- [Dead Weight](https://www.nexusmods.com/vampirebloodlines/mods/455)
+  - `Dead Weight 455 b0.8.7 2026-11-28T18-36Z pmOMKVZY.zip`
+- [Gunplay - Firearms Combat Gameplay Rebalance](https://www.nexusmods.com/vampirebloodlines/mods/454)
+  - `Gunplay 454 1.2 2026-11-27T11-22Z 8NS1e3T7.zip`
+
+### Updated
+
+- [Fashionista](https://www.nexusmods.com/vampirebloodlines/mods/365)
+  - `Fashionista BLSE Plugins 365 1.0 2026-11-29T01-01Z xbAflhwa.zip`
+  - `AsylumPlaylist 1.0.0 365 1.0 2026-11-27T19-46Z IHKBm2hs.zip`
+  - `Malkavian Whispers Reloaded 1.0.1 365 1.0.1 2026-11-27T19-35Z hOn8j5sW.zip`
+- [Bloodlines Script Extender (BLSE)](https://www.nexusmods.com/vampirebloodlines/mods/445)
+  - `Bloodlines Script Extender 445 0.7.2 2026-11-26T13-59Z 5lt3AZqs.zip`
+- [Vampire The Masquerade - Bloodlines Unofficial Patch](https://www.nexusmods.com/vampirebloodlines/mods/80)
+  - `VTMBup120.14 80 12.0.14 2026-11-27T12-35Z oZs9iBfG.exe`
+- [VTMB - Protean and Frenzy Improved](https://www.nexusmods.com/vampirebloodlines/mods/419)
+  - `VTMB Protean Improved 1.4 419 1.4 2026-11-26T18-59Z 3Fuv0rId.zip`
+- [CaineLight - Modern graphics effects and shaders](https://www.nexusmods.com/vampirebloodlines/mods/442)
+  - `CaineLight 442 2.4.1 2026-11-28T12-41Z UIdbpgXx.zip`
+- [CaineCam - Modern third person camera](https://www.nexusmods.com/vampirebloodlines/mods/436)
+  - `CaineCam 436 1.6.4 2026-11-28T13-29Z UIdbpgXl.zip`
+- [CaineHud - Customisable HUD with proper stealth markers](https://www.nexusmods.com/vampirebloodlines/mods/439)
+  - `CaineHud 439 1.4.1 2026-11-28T20-08Z nfzS3tC8.zip`
+- [CaineWorld - Loading speedup with immersive and seamless-ish world transitions](https://www.nexusmods.com/vampirebloodlines/mods/448)
+  - `CaineWorld 448 1.7.3 2026-11-28T16-59Z ADr08nWj.zip`
+- [CainePad - Native Controller Support](https://www.nexusmods.com/vampirebloodlines/mods/432)
+  - `CainePad Loader 432 1.8.1 2026-11-28T10-03Z inRGPwFX.zip`
+
+### Removed
+
+- [No-Intro (Skip Startup - Splash Videos)](https://www.nexusmods.com/vampirebloodlines/mods/266)
+  - `VTMBNo-IntroFix-266-0-1-1688666578.rar`
+- [Optional music HUSHED](https://www.nexusmods.com/vampirebloodlines/mods/368)
+  - `Music HUSHED-368-1-0-1762028492.7z`
+- [Unrealistically Realistic - The Works- RayTracing - Reshade - ENB - HDR](https://www.nexusmods.com/vampirebloodlines/mods/246)
+  - `unreal_enb_final-246-1-4-1679021088.zip`
+- [Nocturnal Excess (ENB-ReShade)](https://www.nexusmods.com/vampirebloodlines/mods/102)
+  - `Nocturnal Excess (ENB-ReShade)-102-2-0-1577916841.zip`
+- [VTMB - Protean and Frenzy Improved](https://www.nexusmods.com/vampirebloodlines/mods/419)
+  - `VTMB Protean Improved 1.3.1 419 1.3.2 2026-11-04T19-32Z kxJn5XbQ.zip`
+- [Conversation Subtitles Only](https://www.nexusmods.com/vampirebloodlines/mods/449)
+  - `ConversationSubtitlesOnly 1.2 449 1.2 2026-11-15T13-25Z QiyWsMq3.zip`
+- [Fashionista](https://www.nexusmods.com/vampirebloodlines/mods/365)
+  - `Computer Greeting-365-1-0-1764834066.7z`
+  - `Set Malkavians Font to Standard Font-365-1-0-1764834313.7z`
+- [CainePad - Native Controller Support](https://www.nexusmods.com/vampirebloodlines/mods/432)
+  - `CainePad Loader 432 1.7.0 2026-11-26T01-29Z vV5jxYhO.zip`
+- [VTMB - Miscellaneous Fixes and Adjustments](https://www.nexusmods.com/vampirebloodlines/mods/420)
+  - `Fixes Adjustments 1.4 420 1.4 2026-11-18T08-04Z hOn8j5A3.zip`
+- [CaineHud - Customisable HUD with proper stealth markers](https://www.nexusmods.com/vampirebloodlines/mods/439)
+  - `CaineHud 439 1.3.3 2026-11-26T01-27Z xbAflhjJ.zip`
+- [Murmurs of Madness VtMB Reshade](https://www.nexusmods.com/vampirebloodlines/mods/361)
+  - `Murmurs of Madness brighter VtMB Reshade-361-1-0-1756893396.7z`
+  - `Murmurs of Madness VtMB Reshade-361-1-0-1756893355.7z`
+- [Unofficial patch Bloodlines Audio fix](https://www.nexusmods.com/vampirebloodlines/mods/207)
+  - `Bloodlines audio fix 207 2.2 2026-09-22T05-00Z MwNCqaJT.zip`
+- [Visual Novel Cel-Shaded VtMB](https://www.nexusmods.com/vampirebloodlines/mods/298)
+  - `VNCS_No_Flashlight-298-1-1-1736082381.zip`
+
+### Mod Changes
+
+- Added Overhaul Options
+- Added Computer-Greeting-BLSE-2.0
+
 ## Fashionista 2.5.0 Steam and GOG
 
 ### Added
