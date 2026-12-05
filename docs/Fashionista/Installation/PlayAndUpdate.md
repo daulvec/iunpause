@@ -27,6 +27,9 @@ Windowed, fullscreen and borderless fullscreen are set in game on every profile,
 
 ![Fashionista launch](/media/img/launch.png)
 
+{: .important}
+> **Linux (Steam Deck, Bazzite):** before clicking **Run**, open **Tools** (the puzzle piece icon) > **Root Builder** and click **Build**. After the game closes, click **Clear** there. Root Builder does this on its own only on Windows. See [Common Issues](/Fashionista/CommonIssues.html#linux-steam-deck-bazzite-and-other-linux-setups).
+
 ### Selecting an Alternate Profile
 
 Select the other profile from the **Profile** menu, then click **Run**. Most options, such as outfits, posters, the HUD style and the Malkavian font, are now changed in game. See [Optional Mods](/Fashionista/OptionalMods.html) for what is still optional in MO2 and how to change the rest. Some options are specific to the main Fashionista profile, so check that page before enabling them.

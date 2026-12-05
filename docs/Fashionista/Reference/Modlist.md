@@ -34,12 +34,13 @@ This is the supplied current Fashionista `modlist.txt` export for the main profi
 -##BLSE_separator
 +Overhaul Options
 +Fashionista Main Menu
-+Computer-Greeting-BLSE-2.0
++Computer-Greeting-BLSE
 -#Late Loaders_separator
 -CainePad - Native Controller Support
 -Interactive Lockpicking
 +Gunplay - Firearms Combat Gameplay Rebalance
 +CaineCam - Modern third person camera
++CaineLight - Fashionista Settings
 +CaineLight - Modern graphics effects and shaders
 -##CaineLight Family of Mods_separator
 -Passive Disciplines visual FX begone (1st person)
@@ -79,7 +80,7 @@ This is the supplied current Fashionista `modlist.txt` export for the main profi
 -Damsel retexture
 -Ancient Lore - Beckett Retexture
 -##NPC Options_separator
-+Wardrobe - Fashionista Outfits
++Wardrobe - Fashionista Outfits (WJ)
 -##Wardrobe Mod_separator
 -##Heather_separator
 -Andrei_Zulu_Warform_Animalism_Beastform_v
@@ -173,14 +174,14 @@ This is the supplied current Fashionista `modlist.txt` export for the main profi
 -Lovely Degenerate - Director's Cut - Female
 -latex_toreador_v1 - Female
 -Jenya's female toreador pc overhaul - Female
-+Golden_Rose_v1.5 - Female
++Golden_Rose - Female
 -Female Toreador retexture by Skeletoff - Female
 -###Toreador - Female_separator
 -##Toreador_separator
 -vampire_Pack_Male_PC - Nosferatu - Male
 -vampire males models pack - Nosferatu - Male
 -vampire_nosferatu - Male
--The Gentleman v1.0 - Male
+-The Gentleman - Male
 -Nosferatu Mother Fucker By Marius217 - Male
 -Nosferatu Gentleman - Male
 -Normal looking clothes for nosferatu - male
@@ -433,7 +434,7 @@ This is the supplied current Fashionista `modlist.txt` export for the main profi
 -###Companion Mod Core Edition Optional Mods Automation_separator
 -Companion Mod Core Edition
 -##Companion Mod Core Edition_separator
--Clan Quest UPgraded - Weapon Sounds Mod 1.1
+-Clan Quest UPgraded - Weapon Sounds Mod
 -Clan Quest UPgraded - Companion Mod Core Edition
 -Clan Quest UPgraded - Camarilla Edition Lite
 -###Clan Quest Mod - Optional Mods_separator
@@ -471,7 +472,7 @@ This is the supplied current Fashionista `modlist.txt` export for the main profi
 -Barabbah_Addon - Alternate Clans
 -Barabbah_Addon - Arsenal Mod
 -###Barabbah Optional Mods_separator
--Barabbah's Addon 7.9.9 (Radio Update)
+-Barabbah's Addon (Radio Update)
 -Barabbah_Addon
 -##Barabbah_Addon Overhaul_separator
 -No nazi antitribu

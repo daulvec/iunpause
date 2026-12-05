@@ -38,45 +38,48 @@ The best way to see an outfit is on your own character in game, with the Wardrob
 
 ## See outfits in game with the Wardrobe
 
-Fashionista includes the [Wardrobe Menu Mod](https://www.nexusmods.com/vampirebloodlines/mods/453) and **Wardrobe - Fashionista Outfits**, which adds every player outfit in the list to the Wardrobe as its own entry. You do not need to enable outfit mods in MO2 to try them on.
+Fashionista includes the [Wardrobe Menu Mod](https://www.nexusmods.com/vampirebloodlines/mods/453) and **Wardrobe - Fashionista Outfits (WJ)**, which adds every player outfit in the list to the Wardrobe as its own entry. You do not need to enable outfit mods in MO2 to try them on.
 
 1. Load a save or start a new game.
 2. Press **F7**. The camera turns to your character and a mouse pointer appears.
-3. Pick a clan on the left and an outfit on the right. The clan tab only decides whose outfits you see; your character's real clan never changes.
+3. Pick a tab at the top, then an outfit from the list. The clan groups only decide whose outfits you see; your character's real clan never changes.
 4. Press **Esc** or **F7** to close it. Your choice is kept in the save.
 
 {: .text-center }
 ![The Wardrobe menu](/media/img/InGame/Wardrobe.jpg)
 
-**Modes**
+**Tabs**
 
 - **Transmog**: one fixed outfit, whatever armor you equip.
 - **Immersive**: pick a look, and the outfit shown changes with the armor you equip, the same way the game's own outfits do.
-- **Own Clothes**: back to the outfit the game would normally show.
+- **NPC Models**: wear the model of a character from the game.
+- **Hands**: pick the first-person hands.
 
-**Filters** (the small words under the tabs; gold means shown, click to switch)
+**Reset clothes** goes back to the outfit the game would normally show.
 
-- **Male / Female**: whose body the outfit is for. Outfits marked "(male)" or "(female)" under a clan are the other gender's models. Your character keeps their own voice and dialogue; only the body changes.
-- **Game Files / Added**: the game's own player models, or the outfits added by Fashionista. The Fashionista outfits are under **Added**.
+**Search and filters**
 
-**Camera**
+- Type in the **search** box to find an outfit by name.
+- **Body**: Male / Female, whose body the outfit is for. Your character keeps their own voice and dialogue; only the body changes.
+- **Source**: Game Files / Added, the game's own player models or the outfits added by Fashionista. The Fashionista outfits are under **Added**.
+
+**Camera and preview**
 
 - **Mouse wheel** over your character zooms in and out.
 - Hold the **right mouse button** and drag to spin around your character.
 - The **arrow keys** also turn and zoom.
+- **F6** hides the menu so you can see the outfit on its own. Press it again to bring the menu back.
 
 **Pose** `<<` `>>` plays the outfit's character sheet animations so you can see it move.
 
 {: .tip}
-> The first time the Wardrobe starts it makes copies of the other gender's models, which takes a second or two. If it tells you on screen that a restart is needed, close the game and start it once more.
->
-> First-person hands always stay your clan's.
+> The first time the Wardrobe starts it converts the Fashionista outfits, which can take a little while. A notice on screen tells you when it is working and if a restart is needed. If it asks for one, close the game and start it once more.
 
-Console commands, if you prefer them: `wardrobe_menu` (opens the menu), `wardrobe_off` (back to your own clothes), `wardrobe_list`, `wardrobe_rescan` and `wardrobe_sequences`. The key and the starting mode can be changed in `wardrobe.ini`, in the **Wardrobe Menu Mod** folder under `Root\Bin\loader\blse\mods\wardrobe\`.
+Console commands, if you prefer them: `wardrobe_menu` (opens the menu), `wardrobe_off` (back to your own clothes), `wardrobe_list`, `wardrobe_rescan` and `wardrobe_sequences`. The keys can be changed in `wardrobe.ini`, in the **Wardrobe - Fashionista Outfits (WJ)** mod folder under `Root\Bin\loader\blse\mods\wardrobe\`.
 
 ## Outfit mods in MO2
 
-The outfit mods are still in MO2 under **Fashion**, sorted by clan and gender, and I have enabled my preferred defaults for the Fashionista profile. These are the outfits the game itself uses when the Wardrobe is set to Own Clothes. Most players can leave them as they are and pick outfits with the Wardrobe instead.
+The outfit mods are still in MO2 under **Fashion**, sorted by clan and gender, and I have enabled my preferred defaults for the Fashionista profile. These are the outfits the game itself uses after **Reset clothes** in the Wardrobe. Most players can leave them as they are and pick outfits with the Wardrobe instead.
 
 - **Armor** 0 is your starting outfit, and 1 to 4 are the other four outfits in the game.
 - **HUD** means the inventory image matches the outfit.
@@ -209,7 +212,7 @@ Outfits marked **(default)** are the ones enabled in MO2 for the Fashionista pro
 - [Nosferatu By Marius217 - Male](https://www.nexusmods.com/vampirebloodlines/mods/189)
 - [Nosferatu Gentleman - Male](https://www.nexusmods.com/vampirebloodlines/mods/328)
 - [Nosferatu Mother Fucker By Marius217 - Male](https://www.nexusmods.com/vampirebloodlines/mods/120)
-- [The Gentleman v1.0 - Male](https://www.nexusmods.com/vampirebloodlines/mods/98)
+- [The Gentleman - Male](https://www.nexusmods.com/vampirebloodlines/mods/98)
 - [vampire males models pack - Nosferatu - Male](https://www.nexusmods.com/vampirebloodlines/mods/229)
 - [vampire_nosferatu - Male](https://www.moddb.com/games/vampire-the-masquerade-bloodlines/addons/vampire-nosferatu-by-marius217)
 - [vampire_Pack_Male_PC - Nosferatu - Male](https://www.moddb.com/games/vampire-the-masquerade-bloodlines/addons/vampires-male-pack-pc-by-marius217)
@@ -247,7 +250,7 @@ Outfits marked **(default)** are the ones enabled in MO2 for the Fashionista pro
 **Female**
 
 - [Female Toreador retexture by Skeletoff - Female](https://www.nexusmods.com/vampirebloodlines/mods/218)
-- Golden_Rose_v1.5 - Female **(default)**
+- Golden_Rose - Female **(default)**
 - [Jenya's female toreador pc overhaul - Female](https://www.nexusmods.com/vampirebloodlines/mods/149)
 - [latex_toreador_v1 - Female](https://www.moddb.com/games/vampire-the-masquerade-bloodlines/addons/female-toreador-replacement)
 - [Lovely Degenerate - Director's Cut - Female](https://www.nexusmods.com/vampirebloodlines/mods/96)

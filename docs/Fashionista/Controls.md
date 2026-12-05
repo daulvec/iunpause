@@ -73,10 +73,11 @@ These are the list's default bindings.
 | What | Key or menu | Notes |
 | ---- | ----------- | ----- |
 | Wardrobe | **F7** | Wear any outfit. Mouse wheel zooms, right mouse drag spins the camera. See [Fashion](Fashion.html) |
+| Wardrobe: hide the menu | **F6** (while the Wardrobe is open) | See the outfit without the menu. Press again to bring it back |
 | Minimap | **F8** | Turns the minimap on and off |
 | Phone | **Up Arrow** to open, **Backspace** to close | Arrow keys and Enter inside the phone |
 | Cheat menu | Open the console, then **F11** | |
-| Caine settings (HUD, dialogue, camera, graphics) | **C** at the main menu | Works with the mouse or the arrow keys |
+| Caine settings (HUD, dialogue, camera, graphics) | **C** at the main menu | Arrow keys to move, **Enter** to change, **Page Up** / **Page Down** for pages, **Esc** to close |
 | Third-person camera: swap shoulder | **Mouse 4** | |
 | Third-person camera: lock-on | **Mouse 3** (wheel click) | Press again to let go |
 | Third-person camera: aim | Hold **Right mouse** with a gun | |
