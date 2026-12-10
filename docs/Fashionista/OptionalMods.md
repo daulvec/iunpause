@@ -60,17 +60,19 @@ The other overhauls have no options. Each profile page has the details.
 These mods are by the same author and share one settings screen. Their settings files (`cainelight.ini`, `cainehud.ini`, `cainesub.ini`, `cainecam.ini` and so on) are in MO2 under **Overwrite > Root > Bin > loader**. Every setting is explained inside the file, and most are re-read while the game runs.
 
 {: .tip}
-> **In-game settings:** at the main menu, press **C**. Click the settings with the mouse, or use the arrow keys, Enter, Page Up and Page Down, and press Esc to close. It has pages for CaineHud and CaineSub. With CainePad you can also open it with **LS + RS** on a controller.
+> **In-game settings:** at the main menu, press **C**. Use the arrow keys, Enter, Page Up and Page Down, and press Esc to close. It has pages for CaineHud and CaineSub. With CainePad you can also open it with **LS + RS** on a controller.
 
 #### CaineLight - Modern graphics effects and shaders (enabled)
 
 This is the graphics mod for the list and replaces the ReShade and ENB options I used to include. It adds per-pixel lighting on characters and props, world reflections, softer shadows, ambient occlusion, anti-aliasing, bloom and anisotropic filtering, without changing any game files. Settings are in `cainelight.ini`.
 
+The list ships my own CaineLight settings in a separate mod, **CaineLight - Fashionista Settings**, placed right below CaineLight so they stay when CaineLight updates. They use 4x anti-aliasing (MSAA 4), a 60 FPS cap and no FPS counter. You can still change everything with **C** at the main menu.
+
 If you see faint marks on the edges of letters, set `MSAA=0` in the `[Display]` section of `cainelight.ini`.
 
 #### CaineCam - Modern third person camera (enabled)
 
-A modern third-person camera: it orbits the character, you move where the camera faces, and it adds lock-on and aiming. **Mouse 4** swaps the camera between shoulders. It also has a first-person body view, which is off by default because it can be buggy. Settings are in `cainecam.ini`. Disable the mod to get the game's own camera back.
+A modern third-person camera: it orbits the character, you move where the camera faces, and it adds lock-on and aiming. **Mouse 4** locks the camera on an enemy (press again to let go). The list turns off its shoulder swap key so Mouse 4 can be used for lock-on. It also has a first-person body view, which is off by default because it can be buggy. Settings are in `cainecam.ini`. Disable the mod to get the game's own camera back.
 
 #### Gunplay - Firearms Combat Gameplay Rebalance (enabled)
 
@@ -96,6 +98,55 @@ It is a big change to how the game plays, so it is off by default. Enable it if 
 #### CainePad - Native Controller Support (disabled)
 
 Controller support for gameplay, menus, dialogue, the character sheet and computers. Enable it if you play with a controller. Click both sticks (**LS + RS**) to open its settings and change the buttons. A note in the lower right of the main menu names the controller it found.
+
+#### Identity - Non-Binary Flavor Mod (disabled)
+
+[Identity](https://www.nexusmods.com/vampirebloodlines/mods/457) lets you choose who your character is, how people address them, and their body, separately. Enable it before you make a new character.
+
+- On the Character Sheet, the game's **Male / Female** switch now picks the body. Two new drop-downs under it pick the **Identity** (Man, Woman or Non-binary) and, for Non-binary, whether people address your character as a man or a woman.
+- The questionnaire asks the identity questions first, and the sheet's drop-downs start with those answers.
+- How you are addressed decides the dialogue lines and scenes you get, since the game only has two genders. The body only changes the look and follows your armor like the game's own models.
+- Every history can be picked whatever the gender.
+
+It works with the Wardrobe: while the Wardrobe has an outfit chosen, the Wardrobe decides how you look. Use **Reset clothes** in the Wardrobe to get your chosen body back. Console commands: `identity` shows your choices, `identity_set man|woman|nonbinary` and `identity_body male|female` change them.
+
+### Gameplay Mods
+
+These are BLSE mods by argalax, who also made Identity. None of them edit game files. Each one keeps its settings in its own mod folder under `Root\Bin\loader\blse\mods\`, and most have console commands to reload or check them.
+
+#### Melee Combat Overhaul (enabled)
+
+Faster, heavier melee in the style of Bloodlines 2. Swings chain into combos using the game's unused attack animations, attacks lunge you toward the enemy and can hit several enemies at once or knock them down, and poise stops groups from keeping you on the floor. It also adds hit-stop, camera jolts and a short slow-motion beat on melee kills.
+
+- **Mouse 5** is a dodge: a quick dash in the direction you move, and melee blows pass through you for a moment. The mod's default is Alt, which I changed because it clashed with Alt+C and Alt+Tab.
+- Settings are in `melee_overhaul.ini`, in the **Melee Combat Overhaul** mod folder under `Root\Bin\loader\blse\mods\melee_overhaul\`. Console commands: `melee_reload`, `melee_status` and `melee_moves`.
+
+#### Gameplay Tweaks (enabled)
+
+Set how hard the game is and how it plays: damage, bosses, ammo, Disciplines, healing, feeding, Humanity and Masquerade, prices, XP, movement and stealth. Open it with **Options > Gameplay > Gameplay Tweaks...**, at the main menu or in game (Esc > Options).
+
+- Presets: Default (the game as it comes), Story (easier), Hard, Hunger (blood drains, hunt to live) and Hunter (every kill pays). You can save your own.
+- Everything is also in `gameplay_tweaks.ini` under `Root\Bin\loader\blse\mods\gameplay_tweaks\`. Console commands: `tweaks_reload` and `tweaks_status`.
+
+#### Gore and Impact (enabled)
+
+Blood sprays, stains, wounds, head pops, severed limbs and bleeding corpses. It only changes visuals, so it cannot break quests. Every effect can be turned off in `gore_impact.ini` under `Root\Bin\loader\blse\mods\gore_impact\`. Console commands: `gore_reload` and `gore_status`.
+
+#### Generation Mechanic - Be a Methuselah (enabled)
+
+Pick your generation at character creation, from 10th to 4th. Lower generations raise the Attribute and Ability cap to 9, but each point costs more XP. The list includes the Blood Pool add-on, so a lower generation also holds more blood (15 at 10th up to 50 at 4th). Console commands: `generation_status` and `generation_set <4-13>`.
+
+#### Bigger Inventory (enabled)
+
+Carry up to 24 melee weapons and 24 guns instead of 7 each. The mouse wheel and pressing a weapon category again cycle through all of them. If you turn it off mid-playthrough, drop to 7 or fewer weapons in each category first, or your save shows weapons under the wrong categories.
+
+#### Console Plus (enabled)
+
+Adds 20 console commands: give whole sets of items, look up item names, heal, set Humanity and Masquerade, inspect what you are looking at, and slow the game down. Type `console_plus` in the console to list them.
+
+#### Character Sheet Experience Cap Fix (enabled)
+
+The character sheet stops showing and spending experience at 1,023, even though the game keeps counting. This raises the limit so the extra XP from Gameplay Tweaks and similar mods can be spent.
 
 ### Accessibility Mods
 
@@ -187,7 +238,7 @@ A trainer for unlocking havens and disciplines, giving items and playing animati
 
 ### Wardrobe Menu Mod (enabled)
 
-Press **F7** to change your outfit. See [Fashion](Fashion.html#see-outfits-in-game-with-the-wardrobe).
+Press **F7** to change your outfit, and **F6** while it is open to hide the menu. See [Fashion](Fashion.html#see-outfits-in-game-with-the-wardrobe).
 
 ## Posters
 
