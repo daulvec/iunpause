@@ -30,6 +30,7 @@ These are the list's default bindings.
 | Auto-walk | **Delete** |
 | Strafe modifier | **End** |
 | First / third person | **Z** |
+| Look up / look down | **U** / **J** |
 
 ### Fighting and items
 
@@ -53,7 +54,7 @@ These are the list's default bindings.
 | Use / talk | **E** |
 | Feed | **F** |
 | Passive disciplines | **G** |
-| End all disciplines | **F8** |
+| End all disciplines | **X** |
 
 ### Screens and saves
 
@@ -73,15 +74,22 @@ These are the list's default bindings.
 | What | Key or menu | Notes |
 | ---- | ----------- | ----- |
 | Wardrobe | **F7** | Wear any outfit. Mouse wheel zooms, right mouse drag spins the camera. See [Fashion](Fashion.html) |
-| Wardrobe: hide the menu | **F6** (while the Wardrobe is open) | See the outfit without the menu. Press again to bring it back |
+| Wardrobe: hide the menu | **F6** (while the Wardrobe is open) | Hides the menu for screenshots. Press again or **Esc** to bring it back |
+| Wardrobe: next / previous outfit | No key by default | Set them in **Options > Controls > Wardrobe**, where the other Wardrobe keys can be changed too |
 | Minimap | **F8** | Turns the minimap on and off |
 | Phone | **Up Arrow** to open, **Backspace** to close | Arrow keys and Enter inside the phone |
 | Cheat menu | Open the console, then **F11** | |
-| Caine settings (HUD, dialogue, camera, graphics) | **C** at the main menu | Arrow keys to move, **Enter** to change, **Page Up** / **Page Down** for pages, **Esc** to close |
-| Third-person camera: swap shoulder | **Mouse 4** | |
-| Third-person camera: lock-on | **Mouse 3** (wheel click) | Press again to let go |
+| Photo Mode | **\*** | Change it in **Options > Controls > Photo Mode** |
+| Weapon wheel | **Q** | From Wheel Menu |
+| Caine settings (HUD, dialogue, camera, graphics) | **C** at the main menu, **Alt** + **C** in game | Arrow keys to move, **Enter** to change, **Page Up** / **Page Down** for pages, **Esc** to close |
+| Third-person camera: lock-on | **Mouse 4** | Press again to let go. Shoulder swap is turned off |
+| Iron sights (with a gun) | **Mouse 3** (wheel click) | From [Gunplay](OptionalMods.html#gunplay---firearms-combat-gameplay-rebalance-enabled) |
 | Third-person camera: aim | Hold **Right mouse** with a gun | |
 | Drag a dead body | Hold **E** (Use) on it | Let go to drop it. From [Dead Weight](OptionalMods.html#dead-weight---jolt-physics-ragdolls-enabled) |
+| Dodge | **Mouse 5** | Quick dash in the direction you move (backwards when standing still). Melee blows pass through you for a moment. From [Melee Combat Overhaul](OptionalMods.html#melee-combat-overhaul-enabled) |
+| Gameplay Tweaks | **Options > Gameplay > Gameplay Tweaks...** | Difficulty presets and tuning, at the main menu or in game. See [Gameplay Tweaks](OptionalMods.html#gameplay-tweaks-enabled) |
+| Generation | Drop-down at character creation | Pick 10th to 4th generation. See [Generation Mechanic](OptionalMods.html#generation-mechanic---be-a-methuselah-enabled) |
+| Companions: regroup | **Y** | Brings every companion to you. Fashionista Companion profile only |
 | Posters | **Options > Posters...** | |
 | Overhaul options | **Options > Overhaul Options...** | Other profiles only, see [Profiles](Profiles.html) |
 
