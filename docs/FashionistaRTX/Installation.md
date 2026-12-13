@@ -20,7 +20,7 @@ Installing Fashionista RTX works the same way as the main Fashionista list, so t
 |                 | GPU |
 | --------------- | --- |
 | **Recommended** | An Nvidia RTX graphics card |
-| **AMD**         | Runs with ray tracing turned off, see [Common Issues](/FashionistaRTX/CommonIssues.html#the-game-crashes-on-an-amd-card) |
+| **AMD**         | Not supported: ray tracing crashes the game on AMD cards |
 
 RTX Remix is far heavier than the original game. If your card struggles, lower the settings in the Remix menu (``alt + x``).
 
@@ -62,7 +62,6 @@ The screenshots for each of these steps are on the [Fashionista install page](/F
 1. When Wabbajack says the installation was successful, close it.
 2. Open the folder you installed into and run `ModOrganizer.exe`.
 3. The **RTX Mod** profile is the only profile and is already selected.
-4. **AMD card?** Enable **RTX AMD Settings** in the left pane before you launch.
 
 {: .caution}
 > **DO NOT UNDER ANY CIRCUMSTANCES RUN LOOT.**

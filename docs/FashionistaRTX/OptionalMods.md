@@ -12,13 +12,9 @@ nav_order: 3
 {: .text-center }
 
 {: .caution}
-> The only extra mods you should enable are the ones under **Optional Mods** in MO2, and **RTX AMD Settings** if you have an AMD card. Don't add CaineLight, ReShade or an ENB: they fight with RTX Remix over `d3d9.dll`.
+> The only extra mods you should enable are the ones under **Optional Mods** in MO2. Don't add CaineLight, ReShade or an ENB: they fight with RTX Remix over `d3d9.dll`.
 
 Like the main list, most options are changed in game instead of by switching mods on and off in MO2. This page covers what is still optional in the RTX list and where each setting lives.
-
-## RTX AMD Settings (disabled)
-
-Ray tracing crashes the game on AMD cards. **RTX AMD Settings** swaps in a Remix `user.conf` with ray tracing turned off and a lower preset, so the game runs on AMD. Enable it if you have an AMD card, and leave it off on Nvidia. See [Common Issues](/FashionistaRTX/CommonIssues.html#the-game-crashes-on-an-amd-card).
 
 ## Companion Mod - BLSE
 

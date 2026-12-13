@@ -18,13 +18,7 @@ Here you find solutions to common RTX issues. Please read through this page and 
 
 ## The game crashes on an AMD card
 
-Ray tracing crashes the game on AMD cards. To play on AMD:
-
-1. In MO2, find **RTX AMD Settings** near the top of the left pane.
-2. Tick it to enable it.
-3. Launch the game with **Run** as normal.
-
-It replaces the Remix `user.conf` with one that has ray tracing turned off and a lower quality preset. You keep the rest of the list, but not the ray traced lighting. Turn it off again if you move to an Nvidia card.
+Ray tracing crashes the game on AMD cards. The list is built for Nvidia RTX cards.
 
 ## No RTX Remix message in the corner
 
@@ -57,11 +51,10 @@ See [Could not find vampire.exe](/Fashionista/CommonIssues.html#could-not-find-v
 If you need help after checking this page, include the following with your report:
 
 1. That you are on **Fashionista RTX**, and your graphics card (Nvidia or AMD, and the model).
-2. Whether **RTX AMD Settings** is enabled.
-3. Your character's clan and gender.
-4. What happened, and what you expected to happen instead. Include the steps that led to the issue.
-5. Screenshots of any error messages.
-6. An affected save file, if you can provide one.
-7. Every change you made to the list, including mods you installed or removed and mods you enabled or disabled.
+2. Your character's clan and gender.
+3. What happened, and what you expected to happen instead. Include the steps that led to the issue.
+4. Screenshots of any error messages.
+5. An affected save file, if you can provide one.
+6. Every change you made to the list, including mods you installed or removed and mods you enabled or disabled.
 
 If you added mods or enabled anything outside the documented [Optional Mods](/FashionistaRTX/OptionalMods.html), post in the **Modified** support category. Problems with the RTX mod itself go to me, not to the RTX mod author.
