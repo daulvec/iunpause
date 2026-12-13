@@ -22,9 +22,10 @@ A Vampire: The Masquerade - Bloodlines list with new content, better graphics, n
 
 [![Fashionista RTX Banner](/media/img/RTX/Splash-Design-RTX.png)](/FashionistaRTX/Fashion-RTX.html)
 
-Fashionista RTX Edition is a Vampire the Masquerade: Bloodlines list that auto installs the RTX Mod in Mod Organizer 2. **The RTX list requires the Steam version of Bloodlines; GOG is not supported for RTX at this time.**
+[Install](/FashionistaRTX/Installation.html) · [Fashion](/FashionistaRTX/Fashion.html) · [Changelog](/FashionistaRTX/Reference/Changelog.html)
+{: .text-center }
 
-[Install Fashionista RTX](/FashionistaRTX/Fashion-RTX.html#installation)
+Fashionista with RTX Remix. Version 1.0 brings the Wardrobe, the BLSE mods, the modern UI and the NPC overhauls from the main list to Safemilk's RTX mod. **Steam only.** [Read more about Fashionista RTX](/FashionistaRTX/Fashion-RTX.html).
 
 ## Trash Panda Valley
 

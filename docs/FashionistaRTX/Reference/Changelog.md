@@ -1,0 +1,456 @@
+---
+layout: default
+title: Changelog
+parent: Reference
+grand_parent: Fashionista RTX
+nav_order: 2
+---
+
+# {{ page.title }}
+
+Version 1.0 rebuilds the RTX list on the current Fashionista setup: RTX Remix 0.0.3, the Unofficial Patch 12.0.15, the BLSE mods, the Wardrobe and the full outfit collection. Before updating from an older RTX version, back up your saves (see [Update the list](/FashionistaRTX/Installation.html#update-the-list)). I suggest starting a new game.
+
+## Fashionista RTX 1.0
+
+- Download size change: -23.1GB (Total: 35.7GB)
+- Install size change: -66.4GB (Total: 84.1GB)
+
+### Added
+
+- [MO2 Improved - Overall AIO QOL Plugin](https://www.nexusmods.com/skyrimspecialedition/mods/201313)
+  - `MO2 Improved 1.1.5.2 201313 1.1.5.2 2026-12-10T02-58Z rvwm2jl9H.zip`
+- [VTMB_RTX_Alpha_0_0_3_RC3.zip](https://www.moddb.com/downloads/start/322117)
+  - `VTMB_RTX_Alpha_0_0_3_RC3.zip`
+- [Fashionista - RTX Edition](https://www.nexusmods.com/vampirebloodlines/mods/397)
+  - `Main Menu-397-1-0-1773677479.7z`
+- [Kezyma's Root Builder for Mod Organizer](https://www.nexusmods.com/skyrimspecialedition/mods/31720)
+  - `Root Builder 5.0.5-31720-5-0-5-1722935359.zip`
+- [Bloodlines Script Extender (BLSE)](https://www.nexusmods.com/vampirebloodlines/mods/445)
+  - `Bloodlines Script Extender 445 0.7.2 2026-11-26T13-59Z 5lt3AZqs.zip`
+- [HandsomeNosferatu.1.rar](https://www.moddb.com/addons/start/174198)
+  - `HandsomeNosferatu.1.rar`
+- [Beautiful Monster - Female Hands Retexture](https://www.nexusmods.com/vampirebloodlines/mods/74)
+  - `Beautiful Monster - Female Hands Retexture-74-1-1548960681.zip`
+- [Corporate Goth Ventrue - male PC armor set](https://www.nexusmods.com/vampirebloodlines/mods/52)
+  - `Corporate Goth Ventrue - male-52-1-0.zip`
+- [HQ Music Tracks](https://www.nexusmods.com/vampirebloodlines/mods/324)
+  - `Main Songs-324-1-0-1722428546.zip`
+  - `Unofficial Patch-324-1-0-1722433956.zip`
+- [Nosferatu.5.rar](https://www.moddb.com/addons/start/177223)
+  - `Nosferatu.5.rar`
+- [NPCs Improved](https://www.nexusmods.com/vampirebloodlines/mods/165)
+  - `NPCs_Improved_27_kxJn5Xgp.rar`
+- [Clan-specific interface](https://www.nexusmods.com/vampirebloodlines/mods/284)
+  - `Nosferatu Interface-284-1-1734878052.rar`
+  - `Toreador interface-284-1-1700899596.rar`
+  - `Ventrue Interface-284-1-1734421537.rar`
+- [VTMB Phone - Music - Fast Travel and More](https://www.nexusmods.com/vampirebloodlines/mods/441)
+  - `VTMB Phone 441 0.5B 2026-11-08T23-58Z NWgpcFGA.zip`
+- [Aristocratic_nosferatu.rar](https://www.moddb.com/addons/start/195709)
+  - `Aristocratic_nosferatu.rar`
+- [Brujah Replacement - Kit (OC)](https://www.nexusmods.com/vampirebloodlines/mods/395)
+  - `Brujah Replacer - Kit-395-1-5-1771381079.zip`
+- [CaineHud - Customisable HUD with proper stealth markers](https://www.nexusmods.com/vampirebloodlines/mods/439)
+  - `CaineHud 439 1.4.3 2026-12-05T14-36Z XhitZ4to.zip`
+- [Character eyes Improved](https://www.nexusmods.com/vampirebloodlines/mods/164)
+  - `Character Eyes Improved-164-16-1719680547.rar`
+- [Gangrel and Beast War Form Replacement - Luna (OC)](https://www.nexusmods.com/vampirebloodlines/mods/375)
+  - `Gangrel and War Form Replacer - Luna-375-1-5-1771377677.zip`
+- [Malkavian Replacement - Mads (OC)](https://www.nexusmods.com/vampirebloodlines/mods/381)
+  - `Malkavian Replacer - Mads-381-1-5-1771377854.zip`
+- [Mingxiao retexture by Skeletoff](https://www.nexusmods.com/vampirebloodlines/mods/213)
+  - `Mingxiao-213-1-0-1654874420.rar`
+- [Neonate Gangrel](https://www.nexusmods.com/vampirebloodlines/mods/408)
+  - `Neonate Gangrel 408 1 2026-07-09T06-09Z NWgpcFfK.rar`
+- [No-Eccentric_Malk.1.rar](https://www.moddb.com/addons/start/179610)
+  - `No-Eccentric_Malk.1.rar`
+- [Overhauled First-Person Hands Models](https://www.nexusmods.com/vampirebloodlines/mods/271)
+  - `overhauled first-person hands models-271-1-1-1695148376.zip`
+- [Rats replacement (useless but cute)](https://www.nexusmods.com/vampirebloodlines/mods/272)
+  - `Rats replacement-272-0-1-1690798473.zip`
+- [Sexy Long Hair Female Toreador (Player) V.3](https://www.nexusmods.com/vampirebloodlines/mods/63)
+  - `Sexy Long Hair Female Toreador by Felizpe V3-63-3-0-1568577739.rar`
+- [Malkavian.rar](https://www.moddb.com/addons/start/177028)
+  - `Malkavian.rar`
+- [Stefan Salvatore for Ventrue](https://www.nexusmods.com/vampirebloodlines/mods/28)
+  - `Skin Stefan Salvatore for Ventrue V 3-28-3.rar`
+- [Toreador Replacement - Veronica (OC)](https://www.nexusmods.com/vampirebloodlines/mods/393)
+  - `Toreador Replacer - Veronica-393-1-5-1771380469.zip`
+- [Dalls_Bloodline_Vampire](https://www.nexusmods.com/vampirebloodlines/mods/4)
+  - `Dalls_Vampire_v2-4-v2-0.7z`
+- [VTMB HD Overhaul](https://www.nexusmods.com/vampirebloodlines/mods/234)
+  - `Model Texture Separation 3 3 234 2.4 2026-08-27T17-24Z UIdbpgeI.zip`
+- [Female Nosferatu by Skeletoff](https://www.nexusmods.com/vampirebloodlines/mods/221)
+  - `MistressNosferatu-221-2-0-1654877333.rar`
+- [Nosferatu Replacement - Zivot (OC)](https://www.nexusmods.com/vampirebloodlines/mods/392)
+  - `Nosferatu Replacer - Zivot-392-1-5-1771380045.zip`
+- [Metalhead_Gangrel.rar](https://www.moddb.com/addons/start/216669)
+  - `Metalhead_Gangrel.rar`
+- [Ventrue Replacement - Parker (OC)](https://www.nexusmods.com/vampirebloodlines/mods/385)
+  - `Ventrue Replacer - Parker-385-1-5-1771379647.zip`
+- [Andrei_Zulu_Warform_Animalism_Beastform_v1.12_Made_By_MooCHa.rar](https://www.moddb.com/addons/start/300008)
+  - `Andrei_Zulu_Warform_Animalism_Beastform_v1.12_Made_By_MooCHa.rar`
+- [Bimbo Nosferatu by katr](https://www.nexusmods.com/vampirebloodlines/mods/224)
+  - `Bimbo Nosferatu by katr-224-1-1659276458.rar`
+- [Bloodlines Voices Remastered](https://www.nexusmods.com/vampirebloodlines/mods/307)
+  - `Bloodlines Voices Remastered Mod Version 1.02-307-1-02-1718799820.zip`
+- [Damon Salvatore for Tremere](https://www.nexusmods.com/vampirebloodlines/mods/29)
+  - `Damon Salvatore Tremere V.5-29-5.rar`
+- [Dzengrave Brujah](https://www.nexusmods.com/vampirebloodlines/mods/380)
+  - `Dzengrave Brujah-380-2-1763535180.rar`
+- [Female Malkavian Outfit Replacer](https://www.nexusmods.com/vampirebloodlines/mods/259)
+  - `Female Malkavian Outfit Replacer-259-v1-1-1684767973.zip`
+- [TOREADORABLE](https://www.nexusmods.com/vampirebloodlines/mods/219)
+  - `Toreadorable-219-3-0-1654876629.rar`
+- [GANGREL_2022.zip](https://www.moddb.com/addons/start/240593)
+  - `GANGREL_2022.zip`
+- [The Blood Countess (Ventrue and Lasombra) V.3](https://www.nexusmods.com/vampirebloodlines/mods/51)
+  - `Blood Countess Ventrue and Lasombra by Felizpe V3-51-3-0-1546091611.rar`
+- [Golden_Rose_v1.5.7z](https://www.moddb.com/addons/start/299724)
+  - `Golden_Rose_v1.5.7z`
+- [Male Brujah Armor Set by Ghanima](https://www.nexusmods.com/vampirebloodlines/mods/87)
+  - `Male Brujah Armor Set-87-1-1554461354.zip`
+- [MALKAVIAN_2022.zip](https://www.moddb.com/addons/start/240589)
+  - `MALKAVIAN_2022.zip`
+- [Malkavian_Male_by_Kenny_Willian.zip](https://www.moddb.com/addons/start/233357)
+  - `Malkavian_Male_by_Kenny_Willian.zip`
+- [Normal looking clothes for nosferatu](https://www.nexusmods.com/vampirebloodlines/mods/243)
+  - `terrible nosferatu-243-1-0-1673418331.7z`
+- [vampire_nosferatu.rar](https://www.moddb.com/addons/start/221444)
+  - `vampire_nosferatu.rar`
+- [Nosferatu_Female.3.rar](https://www.moddb.com/addons/start/177321)
+  - `Nosferatu_Female.3.rar`
+- [Selene from Underworld for Brujah](https://www.nexusmods.com/vampirebloodlines/mods/33)
+  - `Underworld Selene for Brujah-33-1.rar`
+- [Deranged_Darling.zip](https://www.moddb.com/addons/start/102284)
+  - `Deranged_Darling.zip`
+- [materials.1.rar](https://www.moddb.com/addons/start/195088)
+  - `materials.1.rar`
+- [The Gentleman v1.0](https://www.nexusmods.com/vampirebloodlines/mods/98)
+  - `The Gentleman v1.0-98-1-0-1556424554.rar`
+- [THE VAMPIRE ARMAND  by Marius217](https://www.nexusmods.com/vampirebloodlines/mods/145)
+  - `The Vampire Armand  by Marius217-145-1-1591118651.rar`
+- [Toreador Female By Marius217](https://www.nexusmods.com/vampirebloodlines/mods/188)
+  - `toreador Female by Marius217-188-1-1632278308.rar`
+- [Toreador Louis By Marius217](https://www.nexusmods.com/vampirebloodlines/mods/160)
+  - `toreador Louis by Marius217-160-1-1602040681.rar`
+- [Toreador Male By Marius217](https://www.nexusmods.com/vampirebloodlines/mods/184)
+  - `toreador by Marius217-184-1-1627849110.rar`
+- [toreador_reskin_beta.zip](https://www.moddb.com/addons/start/259070)
+  - `toreador_reskin_beta.zip`
+- [Tremere Replacement - Sunshine (OC)](https://www.nexusmods.com/vampirebloodlines/mods/374)
+  - `Tremere Replacer - Sunshine 1.1-374-1-1-1763155150.zip`
+- [TremereMTexturePack.zip](https://www.moddb.com/addons/start/17593)
+  - `TremereMTexturePack.zip`
+- [Tremere_Pack.zip](https://www.moddb.com/addons/start/17492)
+  - `Tremere_Pack.zip`
+- [vampira.zip](https://www.moddb.com/addons/start/242282)
+  - `vampira.zip`
+- [vampire_ventrue_female.rar](https://www.moddb.com/addons/start/220023)
+  - `vampire_ventrue_female.rar`
+- [Ventrue By Marius217](https://www.nexusmods.com/vampirebloodlines/mods/187)
+  - `Ventrue  by Marius217-187-1-1630179822.rar`
+- [Female Brujah by Skeletoff](https://www.nexusmods.com/vampirebloodlines/mods/215)
+  - `NightIsBlack-215-2-0-1654875399.rar`
+- [Allison Mayer Brujah PC Skin](https://www.nexusmods.com/vampirebloodlines/mods/319)
+  - `Brujah Skin-319-2-0-1722106221.7z`
+- [asian_gangrel.zip](https://www.moddb.com/addons/start/17574)
+  - `asian_gangrel.zip`
+- [asian_purple_malkavian_girl.zip](https://www.moddb.com/addons/start/17689)
+  - `asian_purple_malkavian_girl.zip`
+- [Brujah Amy model](https://www.nexusmods.com/vampirebloodlines/mods/332)
+  - `Brujah Amy model-332-4-0-1732954136.zip`
+- [Brujah female model](https://www.nexusmods.com/vampirebloodlines/mods/244)
+  - `Brujah female model 244 23.10.2027 2026-10-23T18-38Z kxJn5XX5.zip`
+- [Vampire Brujah By Marius217](https://www.nexusmods.com/vampirebloodlines/mods/132)
+  - `Pc for Brujah Male by Marius217-132-1-1584673201.rar`
+- [Casual Female Malkavian](https://www.nexusmods.com/vampirebloodlines/mods/267)
+  - `Casual Female Malkavian-267-1-0-1689345021.zip`
+- [Chinatown_vampire.rar](https://www.moddb.com/addons/start/233551)
+  - `Chinatown_vampire.rar`
+- [Female_Tremere_Skin_Set_by_Neisseria.rar](https://www.moddb.com/addons/start/48304)
+  - `Female_Tremere_Skin_Set_by_Neisseria.rar`
+- [Gangrel_Male_by_Kenny_Willian.zip](https://www.moddb.com/addons/start/233356)
+  - `Gangrel_Male_by_Kenny_Willian.zip`
+- [Gore and Impact - a Gore and Blood Mod](https://www.nexusmods.com/vampirebloodlines/mods/464)
+  - `Gore and Impact 464 1.1 2026-12-09T21-25Z UIdbpgbi.zip`
+- [Hooded gangmember black gray retexture](https://www.nexusmods.com/vampirebloodlines/mods/292)
+  - `Gangmember Dark Retex Main File-292-1-0-1708542537.zip`
+- [Identity - Non-Binary Flavor Mod](https://www.nexusmods.com/vampirebloodlines/mods/457)
+  - `Identity 457 1.0 2026-12-04T01-14Z reLYSzYc.zip`
+- [JOKER BRUJAH](https://www.nexusmods.com/vampirebloodlines/mods/123)
+  - `vampire   Joker  brujah-123-1-1573569086.rar`
+- [Lasombra_Ventrue_carbon_skin_By_3Dell.zip](https://www.moddb.com/addons/start/126593)
+  - `Lasombra_Ventrue_carbon_skin_By_3Dell.zip`
+- [latex_toreador_v1.rar](https://www.moddb.com/addons/start/17508)
+  - `latex_toreador_v1.rar`
+- [Malkavian Female Armour](https://www.nexusmods.com/vampirebloodlines/mods/7)
+  - `MalkGirl-7-1-0.rar`
+- [Marius217 Toreador for MavenCousland](https://www.nexusmods.com/vampirebloodlines/mods/379)
+  - `MavenCousland Toreador male-379-1-1762749156.zip`
+- [Modern female toreador female(Fixed)](https://www.nexusmods.com/vampirebloodlines/mods/192)
+  - `ModernTorFemale(Fixed)-192-2-1a-1634819804.zip`
+- [MR DAMP  by Marius217](https://www.nexusmods.com/vampirebloodlines/mods/133)
+  - `Vampire Malkavian  Gangrel  tremere  Toreador    by Marius217-133-1-1586011738.rar`
+- [Neu ventrue](https://www.nexusmods.com/vampirebloodlines/mods/371)
+  - `Neu Ventrue-371-1-1762325963.rar`
+- [NewmalePCMod.2.rar](https://www.moddb.com/addons/start/233503)
+  - `NewmalePCMod.2.rar`
+- [NewPCMod.1.rar](https://www.moddb.com/addons/start/174197)
+  - `NewPCMod.1.rar`
+- [Non-fetishist Nosferatu](https://www.nexusmods.com/vampirebloodlines/mods/299)
+  - `Normal Nosferatu-299-1-1714429815.rar`
+- [Nosferatu Mother Fucker By Marius217](https://www.nexusmods.com/vampirebloodlines/mods/120)
+  - `Nosferatu Mother Fukcer by Marius217-120-1-1567007941.rar`
+- [Black-haired_Toreador_reskin.zip](https://www.moddb.com/addons/start/257201)
+  - `Black-haired_Toreador_reskin.zip`
+- [ProudStannerman Tremere and Toreador](https://www.nexusmods.com/vampirebloodlines/mods/376)
+  - `ProudStannerman Toreador-376-1-1762488690.rar`
+  - `ProudStannerman Tremere-376-1-1762480761.rar`
+- [Samantha Female Player Replacer](https://www.nexusmods.com/vampirebloodlines/mods/251)
+  - `Samantha Female Player Replacer-251-1-0-1678950330.zip`
+- [Sheer Sequined Gown for Malkavian Tremere Toreador or Ventrue](https://www.nexusmods.com/vampirebloodlines/mods/47)
+  - `sequined_gown.zip-47-1-3.zip`
+- [Slick Ventrue](https://www.nexusmods.com/vampirebloodlines/mods/273)
+  - `Slick Ventrue-273-3-1726721829.rar`
+- [Throwing a bone for the Canines](https://www.nexusmods.com/vampirebloodlines/mods/90)
+  - `Throwing a bone for the canines-90-1-0-1555174903.rar`
+- [toreador.zip](https://www.moddb.com/addons/start/17583)
+  - `toreador.zip`
+- [BeautifulMonsterRedux.rar](https://www.moddb.com/addons/start/17687)
+  - `BeautifulMonsterRedux.rar`
+- [tremere.zip](https://www.moddb.com/addons/start/69987)
+  - `tremere.zip`
+- [Tremere Antitribu reskin](https://www.nexusmods.com/vampirebloodlines/mods/306)
+  - `Tremere Antitribu reskin-306-1-5-1720681869.rar`
+- [Tremere Jerry Dandridge's skin Pc](https://www.nexusmods.com/vampirebloodlines/mods/113)
+  - `vampire tremere Jerry Dandridge (Fright Night) by Marius217-113-1-1564250426.rar`
+- [Tremere skin Model by Marius217](https://www.nexusmods.com/vampirebloodlines/mods/114)
+  - `vampire tremere Dark by Marius217-114-1-1565234705.rar`
+- [Vagabond Ventrue](https://www.nexusmods.com/vampirebloodlines/mods/288)
+  - `Vagabond Ventrue-288-1-0-1702943880.rar`
+- [Vampire Female Pack by Marius217](https://www.nexusmods.com/vampirebloodlines/mods/131)
+  - `Vampire pC female Pack  BY Marius217-131-1-1583814244.rar`
+- [vampire males models pack](https://www.nexusmods.com/vampirebloodlines/mods/229)
+  - `vampires males pack-229-1-1663703248.rar`
+- [vampire_ASH_TREMERE.rar](https://www.moddb.com/addons/start/184534)
+  - `vampire_ASH_TREMERE.rar`
+- [vampire_GANGREL_BRUJAH_TREMERE.rar](https://www.moddb.com/addons/start/186124)
+  - `vampire_GANGREL_BRUJAH_TREMERE.rar`
+- [Vampire_Malkavian_Brujah_Gangrel.rar](https://www.moddb.com/addons/start/186491)
+  - `Vampire_Malkavian_Brujah_Gangrel.rar`
+- [vampire_Gangrel_-_Vent.rar](https://www.moddb.com/addons/start/183888)
+  - `vampire_Gangrel_-_Vent.rar`
+- [Brujah Vampire rexture](https://www.nexusmods.com/vampirebloodlines/mods/117)
+  - `Vampire Brujah   my version  Marius 217-117-1-1566516403.rar`
+- [vampire_ventrue_-_toreador_beard_male.rar](https://www.moddb.com/addons/start/180082)
+  - `vampire_ventrue_-_toreador_beard_male.rar`
+- [VV.rar](https://www.moddb.com/addons/start/178313)
+  - `VV.rar`
+- [Wardrobe Menu Mod](https://www.nexusmods.com/vampirebloodlines/mods/453)
+  - `Wardrobe 453 1.2 2026-12-04T01-40Z QiyWsMWW.zip`
+  - `Wardrobe 453 1.0 2026-11-26T22-48Z sPCTRq0n.zip`
+- [YAMR.7z](https://www.moddb.com/addons/start/176262)
+  - `YAMR.7z`
+- [Yuki Custom PC (Recovered)](https://www.nexusmods.com/vampirebloodlines/mods/355)
+  - `Yuki PC Skin-355-1-1750689722.7z`
+- [AAFVentrue.rar](https://www.moddb.com/addons/start/259073)
+  - `AAFVentrue.rar`
+- [Another female PC by Skeletoff](https://www.nexusmods.com/vampirebloodlines/mods/220)
+  - `FmPc-220-2-0-1654877046.rar`
+- [Blonde_Malkavian.zip](https://www.moddb.com/addons/start/32806)
+  - `Blonde_Malkavian.zip`
+- [Brujah opium outfits overhaul](https://www.nexusmods.com/vampirebloodlines/mods/335)
+  - `Brujah opium-335-1-0-1735584083.rar`
+- [demonastery_female_t.zip](https://www.moddb.com/addons/start/259066)
+  - `demonastery_female_t.zip`
+- [Mad_Malk_V1.rar](https://www.moddb.com/addons/start/17589)
+  - `Mad_Malk_V1.rar`
+- [Eccentric Malkavian Male](https://www.nexusmods.com/vampirebloodlines/mods/46)
+  - `male_malk-46-1-2.zip`
+- [Female Toreador retexture by Skeletoff](https://www.nexusmods.com/vampirebloodlines/mods/218)
+  - `Toretexture-218-1-0-1654876275.rar`
+- [Female_Malkavian_Armor_0_Reskin.zip](https://www.moddb.com/addons/start/287743)
+  - `Female_Malkavian_Armor_0_Reskin.zip`
+- [Gangrel skin - Lacuna Coil fan](https://www.nexusmods.com/vampirebloodlines/mods/353)
+  - `main-353-1-0-1749277038.7z`
+- [Gangrel_fem.rar](https://www.moddb.com/addons/start/17572)
+  - `Gangrel_fem.rar`
+- [Gangrel_Male_Reskin.zip](https://www.moddb.com/addons/start/25615)
+  - `Gangrel_Male_Reskin.zip`
+- [Jenya's female toreador pc overhaul](https://www.nexusmods.com/vampirebloodlines/mods/149)
+  - `Jenya's female toreador pc-149-1-0-1594830583.zip`
+  - `New hands texture-149-1-0-1596153267.zip`
+- [Libertarian Ventrue](https://www.nexusmods.com/vampirebloodlines/mods/317)
+  - `Libertarian Ventrue-317-1-0-1719329227.zip`
+- [malemalk0.zip](https://www.moddb.com/addons/start/17585)
+  - `malemalk0.zip`
+- [Malkavian Fem Joker Skin](https://www.nexusmods.com/vampirebloodlines/mods/44)
+  - `Fem Joker Malkavian Skin-44-.zip`
+- [Malkavian_Corset.zip](https://www.moddb.com/addons/start/88982)
+  - `Malkavian_Corset.zip`
+- [Malkavian Noir](https://www.nexusmods.com/vampirebloodlines/mods/45)
+  - `malk_noir-45-2-0.zip`
+- [Malkavian_-_Goth_Re-skin.rar](https://www.moddb.com/addons/start/51066)
+  - `Malkavian_-_Goth_Re-skin.rar`
+- [Mercurio - HD Retexture](https://www.nexusmods.com/vampirebloodlines/mods/156)
+  - `Mercurio Retexture - 4096x2048-156-1-1-1599728978.zip`
+- [Nosferatu Gentleman](https://www.nexusmods.com/vampirebloodlines/mods/328)
+  - `Nosferatu Gentleman-328-1-1727791218.rar`
+- [Pretty as a Flower - A Lily Reskin](https://www.nexusmods.com/vampirebloodlines/mods/130)
+  - `Pretty as a Flower - A Lily Reskin-130-1-0-1583063947.7z`
+- [Prince LaCroix (Cretinous Charm Version)](https://www.nexusmods.com/vampirebloodlines/mods/56)
+  - `New Badass Prince LaCroix-56-1-1540324215.rar`
+- [Raving Malkavian](https://www.nexusmods.com/vampirebloodlines/mods/161)
+  - `Raving Malkavian-161-v1-1603887492.zip`
+- **silentmasqu.7z**
+  - `silentmasqu.7z`
+- [Subtle Female Malkavian](https://www.nexusmods.com/vampirebloodlines/mods/1)
+  - `Subtle Female Malkavian-1-1-01.7z`
+- [Sweet Heather by Skeletoff](https://www.nexusmods.com/vampirebloodlines/mods/212)
+  - `Sweet Heather by Skeletoff-212-1-2-1654873880.rar`
+- [Tainted Love - A Heather Reskin Pack](https://www.nexusmods.com/vampirebloodlines/mods/73)
+  - `Goth Outfit - No Bracers-73-1-1548586811.zip`
+- [Those Goth Kids - Dancers Pack](https://www.nexusmods.com/vampirebloodlines/mods/81)
+  - `Those Goth Kids - Dancers Pack-81-2-1553964747.zip`
+  - `Cybergoth Girl-81-2-1553964828.zip`
+- [trem.rar](https://www.moddb.com/addons/start/97952)
+  - `trem.rar`
+- [Tremere skin Model Red by Marius217](https://www.nexusmods.com/vampirebloodlines/mods/116)
+  - `vampire Tremere Male my version original by Marius217-116-1-1565840224.rar`
+- [Tremere with a Beard](https://www.nexusmods.com/vampirebloodlines/mods/279)
+  - `Tremere With a Beard-279-1-0-1697766152.7z`
+- [vampire_Malkavian_Fight_club.rar](https://www.moddb.com/addons/start/176957)
+  - `vampire_Malkavian_Fight_club.rar`
+- [vampire_Pack_Male_PC.rar](https://www.moddb.com/addons/start/183093)
+  - `vampire_Pack_Male_PC.rar`
+- [vampire_toreador.rar](https://www.moddb.com/addons/start/176545)
+  - `vampire_toreador.rar`
+- [Ventrue_Female_Skin_by_Soya.zip](https://www.moddb.com/addons/start/259059)
+  - `Ventrue_Female_Skin_by_Soya.zip`
+- [Warrior_Wolf_Gangrel.rar](https://www.moddb.com/addons/start/179930)
+  - `Warrior_Wolf_Gangrel.rar`
+- [Antitribu Mod Lasombra all black clothes](https://www.nexusmods.com/vampirebloodlines/mods/248)
+  - `VtmB Antitribu Lasombra black clothes-248-1-0-1678275328.rar`
+- [Interactive Lockpicking](https://www.nexusmods.com/vampirebloodlines/mods/450)
+  - `Interactive Lockpicking 450 1.0 2026-11-20T02-23Z inRGPw9V.zip`
+- [Ventrue_Male_TrenchCoat_by_Shikamaru.rar](https://www.moddb.com/addons/start/259074)
+  - `Ventrue_Male_TrenchCoat_by_Shikamaru.rar`
+- [Generation Mechanic - Be a Methuselah](https://www.nexusmods.com/vampirebloodlines/mods/459)
+  - `Generation with Blood Pool 459 1.1 2026-12-12T16-22Z vV5jxYja.zip`
+- [nosf_male.zip](https://www.moddb.com/addons/start/79181)
+  - `nosf_male.zip`
+- [malkfemarmor0.zip](https://www.moddb.com/addons/start/81693)
+  - `malkfemarmor0.zip`
+- [r.rar](https://www.moddb.com/addons/start/262709)
+  - `r.rar`
+- [The Crow Malkavian](https://www.nexusmods.com/vampirebloodlines/mods/331)
+  - `The Crow Malkavian 1.1-331-1-1-1733951998.zip`
+- [Unique_Gangrel.zip](https://www.moddb.com/addons/start/177681)
+  - `Unique_Gangrel.zip`
+- [vampire_Toreador_-_the_lizard_king.1.rar](https://www.moddb.com/addons/start/179577)
+  - `vampire_Toreador_-_the_lizard_king.1.rar`
+- [VENTRUE FEMALE RESKIN](https://www.nexusmods.com/vampirebloodlines/mods/277)
+  - `Ventrue female reskin-277-v1-1697582925.7z`
+- [CaineCam - Modern third person camera](https://www.nexusmods.com/vampirebloodlines/mods/436)
+  - `CaineCam 436 1.6.6 2026-12-05T14-21Z t8GurPuw.zip`
+- [Memory Limit Expansion](https://www.nexusmods.com/vampirebloodlines/mods/451)
+  - `Memory Limit Expansion 451 1.3.3 2026-12-13T11-54Z ecvdg0dA.zip`
+- [Wheel Menu - BETA](https://www.nexusmods.com/vampirebloodlines/mods/443)
+  - `Weapon Wheel 443 0.2 2026-12-09T09-55Z ADr08n0i.zip`
+- [CaineSub - Modern dialog UI and subtitles](https://www.nexusmods.com/vampirebloodlines/mods/437)
+  - `CaineSub 1.5.0 437 1.5.0 2026-12-05T14-54Z ZjPrnJrP.zip`
+- [Gunplay - Firearms Combat Gameplay Rebalance](https://www.nexusmods.com/vampirebloodlines/mods/454)
+  - `Gunplay 454 1.2 2026-11-27T11-22Z 8NS1e3T7.zip`
+- [Photo Mode](https://www.nexusmods.com/vampirebloodlines/mods/456)
+  - `Photo Mode 456 1.1 2026-12-04T00-47Z sPCTRqTq.zip`
+- [Venus Retextured](https://www.nexusmods.com/vampirebloodlines/mods/16)
+  - `Venus Retexture-16-1-0.zip`
+- [Viking_Embraced.rar](https://www.moddb.com/addons/start/216674)
+  - `Viking_Embraced.rar`
+- [Console Plus - New Console Commands](https://www.nexusmods.com/vampirebloodlines/mods/465)
+  - `Console Plus 465 1.0 2026-12-09T20-49Z UIdbpgbo.zip`
+- [Advanced Character Creation](https://www.nexusmods.com/vampirebloodlines/mods/460)
+  - `ACC 460 b0.1 2026-12-07T20-44Z KoaqQbqI.zip`
+- [Engine Fixes and Tweaks (BLSE)](https://www.nexusmods.com/vampirebloodlines/mods/446)
+  - `Engine Fixes and Tweaks 446 1.4 2026-11-29T17-23Z P36Lz9UP.zip`
+- [Auspex Audio](https://www.nexusmods.com/vampirebloodlines/mods/452)
+  - `Auspex Audio 452 1.0.1 2026-11-28T13-10Z bBDyMOt9.zip`
+- [E Mesh Edit](https://www.nexusmods.com/vampirebloodlines/mods/238)
+  - `E Mesh Edit-238-1-1-1671997987.7z`
+- [Game Tweaks - Tweak Various Variables for Difficulty Tuning](https://www.nexusmods.com/vampirebloodlines/mods/466)
+  - `Gameplay Tweaks 466 1.0 2026-12-09T21-17Z bBDyMOyF.zip`
+- [Character Sheet Experience Cap Fix](https://www.nexusmods.com/vampirebloodlines/mods/467)
+  - `Experience Fix 467 1.0 2026-12-09T22-02Z g2xOV1Of.zip`
+- [Latex Dictator Malkavian](https://www.nexusmods.com/vampirebloodlines/mods/285)
+  - `Latex Dictator Malkavian-285-1-0-1701728128.zip`
+- [CainePad - Native Controller Support](https://www.nexusmods.com/vampirebloodlines/mods/432)
+  - `CainePad Loader 432 1.9.0 2026-12-05T15-30Z SgkhvuhK.zip`
+- [Bigger Inventory - More Inventory Slots](https://www.nexusmods.com/vampirebloodlines/mods/463)
+  - `Bigger Inventory 463 1.0 2026-12-09T17-53Z z0HkuGk1.zip`
+- [Jeanette Mesh Edit](https://www.nexusmods.com/vampirebloodlines/mods/222)
+  - `Jeanette mesh edit-222-1-1655221165.7z`
+- [Carthian Damsel](https://www.nexusmods.com/vampirebloodlines/mods/225)
+  - `Carthian Damsel-225-1-01-1663357231.zip`
+- [Malkavian with Circular Beard](https://www.nexusmods.com/vampirebloodlines/mods/427)
+  - `Le beard 427 1 2026-10-04T06-45Z UIdbpg6S.rar`
+- [Ancient Lore - Beckett Retexture](https://www.nexusmods.com/vampirebloodlines/mods/115)
+  - `Ancient Lore - Beckett Retexture-115-1-1565440102.zip`
+- [Lily UV map fix](https://www.nexusmods.com/vampirebloodlines/mods/237)
+  - `Lily UV map fix-237-1-1671754711.7z`
+- [Melee Combat Overhaul](https://www.nexusmods.com/vampirebloodlines/mods/468)
+  - `Melee Overhaul 1.4.0 468 1.4 2026-12-10T01-48Z VElabdaU.zip`
+- [Inventory icon for Malkavian Noir](https://www.nexusmods.com/vampirebloodlines/mods/269)
+  - `Malk_Noir_HUD-269-1-0-1690294667.zip`
+- [Better lockpicking icons for UP](https://www.nexusmods.com/vampirebloodlines/mods/308)
+  - `Lockpicking icons for UP-308-1-0-1717262414.rar`
+- [CaineWorld - Loading speedup with immersive and seamless-ish world transitions](https://www.nexusmods.com/vampirebloodlines/mods/448)
+  - `CaineWorld 448 1.8.2 2026-12-05T14-47Z kxJn5XnO.zip`
+- [VTMB Cheat Menu](https://www.nexusmods.com/vampirebloodlines/mods/434)
+  - `Cheat Menu 434 0.8 2026-12-12T02-05Z 9rTHGRHu.zip`
+- [VTMB Minimap](https://www.nexusmods.com/vampirebloodlines/mods/431)
+  - `Minimap 431 2.1 2026-11-02T21-24Z GS7XL66B.zip`
+- **vampire.exe**
+  - `vampire.exe`
+- [MO2 Basic Game Plugin for Bloodlines](https://www.nexusmods.com/vampirebloodlines/mods/438)
+  - `MO2 Basic Game Plugin 438 1.1 2026-11-01T00-15Z E4MsBKKt.7z`
+
+### Updated
+
+- [Vampire The Masquerade - Bloodlines Unofficial Patch](https://www.nexusmods.com/vampirebloodlines/mods/80)
+  - `VTMBup120.15 80 12.0.15 2026-11-30T09-35Z DqeUNfUE.exe`
+- [Fashionista](https://www.nexusmods.com/vampirebloodlines/mods/365)
+  - `Fashionista BLSE Plugins 365 1.1 2026-12-10T18-57Z pmOMKVME.zip`
+  - `Computer Greeting BLSE 365 2.0 2026-12-12T23-33Z HYoJX7J8.zip`
+- [Malkavian Goth Female](https://www.nexusmods.com/vampirebloodlines/mods/378)
+  - `Malkavian Goth Female-378-0-0-2-1773727955.7z`
+- [Corporate Goth](https://www.nexusmods.com/vampirebloodlines/mods/327)
+  - `Corporate Goth Ventrue-327-1-2-1762662537.rar`
+
+### Removed
+
+- [Vampire The Masquerade - Bloodlines Unofficial Patch](https://www.nexusmods.com/vampirebloodlines/mods/80)
+  - `VTMBup115.56-80-11-5-1771096632.exe`
+- [VTMB_RTX_Alpha_0_0_2.1.zip](https://www.moddb.com/downloads/start/293687)
+  - `VTMB_RTX_Alpha_0_0_2.1.zip`
+- [Fashionista](https://www.nexusmods.com/vampirebloodlines/mods/365)
+  - `Fashionista Main Menu - RTX Edition-365-1-0-1772590272.zip`
+  - `MO2 Plugin-365-1-0-1764835640.7z`
+  - `Computer Greeting-365-1-0-1764834066.7z`
+  - `Set Malkavians Font to Standard Font-365-1-0-1764834313.7z`
+- [Nosferatu By Marius217](https://www.nexusmods.com/vampirebloodlines/mods/189)
+  - `Nosferatu by Marius217-189-1-1633574221.rar`
+- [Malkavian Goth Female](https://www.nexusmods.com/vampirebloodlines/mods/378)
+  - `Malkavian Goth Female-378-0-0-1-1762653025.7z`
+- [No-Intro (Skip Startup - Splash Videos)](https://www.nexusmods.com/vampirebloodlines/mods/266)
+  - `VTMBNo-IntroFix-v.0.2-266-0-2-1767131793.zip`
+
+
+### List changes
+
+- Moved to RTX Remix 0.0.3 RC3 and the Unofficial Patch Plus 12.0.15.
+- Added the Fashionista BLSE mods: Overhaul Options, Computer Greeting, the Wardrobe, Clan UI Themes, Asylum Playlist and Malkavian Whispers Reloaded.
+- Added **Wardrobe - Fashionista Outfits (RTX)**, a trimmed copy of the Fashionista outfit pack. The outfits whose files only exist in the overhaul repacks (the 7 Bloodlines Extreme outfits and 6 others) are removed, along with 2 exact duplicates. See [Fashion](/FashionistaRTX/Fashion.html).
+- Added Fashionista Companions and CainePad as optional mods. Both are off by default. See [Optional Mods](/FashionistaRTX/OptionalMods.html).
+- Added Melee Combat Overhaul, Gunplay, Gore and Impact, Memory Limit Expansion and the RTX muzzle flash patch.
+- CaineLight is not in the RTX list on purpose: RTX Remix replaces its lighting.
