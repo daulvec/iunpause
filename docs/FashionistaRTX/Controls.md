@@ -78,6 +78,8 @@ These are the list's default bindings.
 | Minimap | **F8** | Turns the minimap on and off |
 | Phone | **Up Arrow** to open, **Backspace** to close | Arrow keys and Enter inside the phone |
 | Cheat menu | Open the console, then **F11** | |
+| Photo Mode | **F11** | Change it in **Options > Controls > Photo Mode**. It shares F11 with the cheat menu, so rebind one of them if they get in the way |
+| Weapon wheel | Hold **Q** | Tap to swap back to your last weapon. From Wheel Menu |
 | Caine settings (HUD, dialogue, camera) | **C** at the main menu | Arrow keys to move, **Enter** to change, **Page Up** / **Page Down** for pages, **Esc** to close |
 | Third-person camera: swap shoulder | **Mouse 4** | |
 | Third-person camera: lock-on | **Mouse 3** (wheel click) | Press again to let go |
