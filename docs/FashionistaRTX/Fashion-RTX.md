@@ -15,7 +15,7 @@ has_toc: false
 > Fashionista RTX requires the **Steam version of Bloodlines**. The GOG version is not supported for this list.
 
 {: .warning}
-> **AMD graphics cards:** this list is built for Nvidia RTX cards. Ray tracing crashes the game on AMD cards.
+> **AMD graphics cards:** this list is built for Nvidia RTX cards and is untested on AMD. AMD is not officially supported, so if you try it, testing it is on you.
 
 ## Quick Links
 
@@ -60,7 +60,7 @@ I will try to update the list whenever there is an update to the RTX mod, and wh
 - When you launch the game there should be a custom main menu and a message in the top corner of the screen telling you that RTX Remix is running. If you do not see this, reinstall the list or check the Discord for support.
 - The shortcut to open the RTX Remix menu is ``alt + x``.
 - The first time you load an area, give the shaders time to compile. You won't see the RTX changes until they are done.
-- This is designed for Nvidia RTX cards. Ray tracing crashes the game on AMD cards.
+- This is designed for Nvidia RTX cards. It is untested on AMD cards and AMD is not officially supported.
 - This is an alpha and there will be bugs. Accept that and DO NOT bother the RTX mod author.
 
 ### Overrides - For the LOVE OF GOD DONT FUCKING TOUCH THIS

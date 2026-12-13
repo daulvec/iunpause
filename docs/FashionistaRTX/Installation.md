@@ -20,7 +20,7 @@ Installing Fashionista RTX works the same way as the main Fashionista list, so t
 |                 | GPU |
 | --------------- | --- |
 | **Recommended** | An Nvidia RTX graphics card |
-| **AMD**         | Not supported: ray tracing crashes the game on AMD cards |
+| **AMD**         | Untested and not officially supported. Try it at your own risk |
 
 RTX Remix is far heavier than the original game. If your card struggles, lower the settings in the Remix menu (``alt + x``).
 

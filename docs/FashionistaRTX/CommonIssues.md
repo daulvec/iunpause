@@ -16,9 +16,9 @@ has_toc: true
 
 Here you find solutions to common RTX issues. Please read through this page and the main [Fashionista Common Issues](/Fashionista/CommonIssues.html) page before asking questions in Discord.
 
-## The game crashes on an AMD card
+## AMD graphics cards
 
-Ray tracing crashes the game on AMD cards. The list is built for Nvidia RTX cards.
+Fashionista RTX is built for Nvidia RTX cards and is untested on AMD cards. AMD is not officially supported: if you want to try it, testing it is on you, and I can't help with AMD specific problems.
 
 ## No RTX Remix message in the corner
 
